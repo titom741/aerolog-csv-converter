@@ -22,24 +22,24 @@ const LANGUAGE_OPTIONS = [
 
 const TRANSLATIONS = {
   en: {
-    page_title: "AeroLog CSV Converter",
-    page_title_file: "AeroLog CSV/XLSX Converter",
-    eyebrow: "AeroLog Import Tools",
+    page_title: "AnaLog CSV Converter",
+    page_title_file: "AnaLog Import Converter",
+    eyebrow: "AnaLog Import Tools",
     version_label: "Version",
     language_label: "Language",
     hero_title_html: "CSV to <code>Flights.json</code>, <code>Pilots.json</code>, and <code>Aircrafts.json</code>",
     hero_copy: "This page reads a single CSV file, automatically detects known columns, validates the minimum required fields, and generates the three JSON files expected by the app.",
-    hero_title_file_html: "CSV/XLSX to <code>Flights.json</code>, <code>Pilots.json</code>, and <code>Aircrafts.json</code>",
-    hero_copy_file: "This page reads a single CSV or XLSX file, automatically detects known columns, validates the minimum required fields, and generates the three JSON files expected by the app.",
+    hero_title_file_html: "Your logbook to <code>Flights.json</code>, <code>Pilots.json</code>, and <code>Aircrafts.json</code>",
+    hero_copy_file: "This page reads a single logbook file (CSV, TXT, XLSX, ODS, HTML or PDF), automatically detects known columns, validates the minimum required fields, and generates the three JSON files expected by the app.",
     hero_why_title: "Why this page exists",
     hero_why_copy: "CSV exports often use labels that do not match the app. This tool helps normalize them before import so the generated JSON stays usable.",
     hero_how_title: "How to use it",
     hero_how_copy: "Load a CSV, drag the expected labels onto the right columns, fix orange or red signals, then download the three JSON files.",
-    hero_how_copy_file: "Load a CSV or XLSX file, drag the expected labels onto the right columns, fix orange or red signals, then download the three JSON files.",
+    hero_how_copy_file: "Load your logbook file, drag the expected labels onto the right columns, fix orange or red signals, then download the three JSON files.",
     hero_minimums_title: "Minimum fields",
     hero_minimums_copy_html: "<strong>Flight</strong>: date, registration, pilot 1, and total aircraft or simulator time.<br><strong>Aircraft</strong>: manufacturer and model.<br><strong>Route</strong>: departure and arrival for non-simulator rows.",
     choose_csv: "Choose a CSV",
-    choose_file: "Choose a CSV or XLSX",
+    choose_file: "Choose a file",
     download_csv_template: "Download CSV template",
     download_xlsx_template: "Download XLSX template",
     output_filenames_html: "Output filenames are always set to <code>Flights.json</code>, <code>Pilots.json</code>, and <code>Aircrafts.json</code>.",
@@ -62,7 +62,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Airport codes are kept as-is in the JSON, but the app will only import flights if those codes already exist in its airport database.",
     result_title: "Result",
     status_no_file: "No file loaded.",
-    summary_rows: "CSV/XLSX Rows",
+    summary_rows: "Rows read",
     summary_flights: "Flights",
     summary_pilots: "Pilots",
     summary_aircrafts: "Aircrafts",
@@ -72,9 +72,9 @@ const TRANSLATIONS = {
     download_pilots: "Download Pilots.json",
     download_aircrafts: "Download Aircrafts.json",
     header_overrides_title: "CSV header editor",
-    header_overrides_title_file: "CSV/XLSX header editor",
+    header_overrides_title_file: "Column header editor",
     header_overrides_copy: "Drag an expected label onto a column to rename it automatically, or edit it manually. You can also add or remove headers.",
-    header_overrides_copy_file: "Drag an expected label onto a CSV or XLSX column to rename it automatically, or edit it manually. You can also add or remove headers.",
+    header_overrides_copy_file: "Drag an expected label onto a column of your file to rename it automatically, or edit it manually. You can also add or remove headers.",
     header_overrides_add: "Add a header",
     header_overrides_reset: "Reset renaming",
     expected_fields_title: "Recognized labels",
@@ -103,7 +103,7 @@ const TRANSLATIONS = {
     header_editor_action: "Action",
     header_detected_target: "Recognition",
     header_overrides_placeholder: "Load a CSV to edit column names.",
-    header_overrides_placeholder_file: "Load a CSV or XLSX file to edit column names.",
+    header_overrides_placeholder_file: "Load a file to edit column names.",
     header_manual_column: "Manual header",
     header_default_value_label: "Default value",
     header_default_value_placeholder: "Applied to every row",
@@ -152,9 +152,13 @@ const TRANSLATIONS = {
     no_errors: "No errors.",
     no_warnings: "No warnings.",
     unknown_error_csv: "Unknown error while reading the CSV.",
-    csv_empty: "The CSV file is empty.",
+    csv_empty: "The file is empty.",
     xlsx_parse_error: "Unable to read the XLSX file.",
     xlsx_missing_sheet: "No worksheet was found in this XLSX file.",
+    supported_formats_html: "Accepted formats: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code>, and <code>PDF</code>. In a PDF, the table must contain text (not a scan).",
+    file_parse_error: "Unable to read this file.",
+    no_table_found: "No table was found in this file.",
+    pdf_no_text: "No text was found in this PDF. It may be a scan: export your logbook as CSV or XLSX instead.",
     loaded_file_fallback: "the loaded file",
     error_missing_date_column: "Date column not found. Add something like `date`, `flight_date`, or `pilotlog_date`.",
     error_missing_registration_column: "Registration column not found. Add something like `registration`, `tail`, or `ac_reg`.",
@@ -211,24 +215,24 @@ const TRANSLATIONS = {
     template_sample_remark: "Sample flight"
   },
   fr: {
-    page_title: "Convertisseur CSV AeroLog",
-    page_title_file: "Convertisseur CSV/XLSX AeroLog",
-    eyebrow: "Outils d'import AeroLog",
+    page_title: "Convertisseur CSV AnaLog",
+    page_title_file: "Convertisseur d'import AnaLog",
+    eyebrow: "Outils d'import AnaLog",
     version_label: "Version",
     language_label: "Langue",
     hero_title_html: "CSV vers <code>Flights.json</code>, <code>Pilots.json</code> et <code>Aircrafts.json</code>",
     hero_copy: "Cette page lit un fichier CSV, détecte automatiquement les colonnes connues, vérifie les champs minimums requis et génère les trois fichiers JSON attendus par l'app.",
-    hero_title_file_html: "CSV/XLSX vers <code>Flights.json</code>, <code>Pilots.json</code> et <code>Aircrafts.json</code>",
-    hero_copy_file: "Cette page lit un fichier CSV ou XLSX, détecte automatiquement les colonnes connues, vérifie les champs minimums requis et génère les trois fichiers JSON attendus par l'app.",
+    hero_title_file_html: "Votre carnet de vol vers <code>Flights.json</code>, <code>Pilots.json</code> et <code>Aircrafts.json</code>",
+    hero_copy_file: "Cette page lit un fichier de carnet de vol (CSV, TXT, XLSX, ODS, HTML ou PDF), détecte automatiquement les colonnes connues, vérifie les champs minimums requis et génère les trois fichiers JSON attendus par l'app.",
     hero_why_title: "Pourquoi cette page existe",
     hero_why_copy: "Les exports CSV utilisent souvent des libellés qui ne correspondent pas à ceux de l'app. Cet outil sert à les normaliser avant l'import pour garder des JSON exploitables.",
     hero_how_title: "Comment l'utiliser",
     hero_how_copy: "Chargez un CSV, glissez les étiquettes attendues sur les bonnes colonnes, corrigez les signaux orange ou rouges, puis téléchargez les trois fichiers JSON.",
-    hero_how_copy_file: "Chargez un fichier CSV ou XLSX, glissez les étiquettes attendues sur les bonnes colonnes, corrigez les signaux orange ou rouges, puis téléchargez les trois fichiers JSON.",
+    hero_how_copy_file: "Chargez votre fichier, glissez les étiquettes attendues sur les bonnes colonnes, corrigez les signaux orange ou rouges, puis téléchargez les trois fichiers JSON.",
     hero_minimums_title: "Champs minimums",
     hero_minimums_copy_html: "<strong>Vol</strong> : date, immatriculation, pilote 1 et temps total avion ou simulateur.<br><strong>Avion</strong> : constructeur et modèle.<br><strong>Trajet</strong> : départ et arrivée pour les lignes non simulateur.",
     choose_csv: "Choisir un CSV",
-    choose_file: "Choisir un CSV ou XLSX",
+    choose_file: "Choisir un fichier",
     download_csv_template: "Télécharger le modèle CSV",
     download_xlsx_template: "Télécharger le modèle XLSX",
     output_filenames_html: "Les noms de sortie sont toujours <code>Flights.json</code>, <code>Pilots.json</code> et <code>Aircrafts.json</code>.",
@@ -251,7 +255,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Les codes aéroport sont conservés tels quels dans le JSON, mais l'app n'importera les vols que si ces codes existent déjà dans sa base aéroports.",
     result_title: "Résultat",
     status_no_file: "Aucun fichier chargé.",
-    summary_rows: "Lignes CSV/XLSX",
+    summary_rows: "Lignes lues",
     summary_flights: "Vols",
     summary_pilots: "Pilotes",
     summary_aircrafts: "Avions",
@@ -261,9 +265,9 @@ const TRANSLATIONS = {
     download_pilots: "Télécharger Pilots.json",
     download_aircrafts: "Télécharger Aircrafts.json",
     header_overrides_title: "Éditeur de headers CSV",
-    header_overrides_title_file: "Éditeur de headers CSV/XLSX",
+    header_overrides_title_file: "Éditeur de headers",
     header_overrides_copy: "Glissez une étiquette attendue sur une colonne pour la renommer automatiquement, ou modifiez-la manuellement. Vous pouvez aussi ajouter ou supprimer des headers.",
-    header_overrides_copy_file: "Glissez une étiquette attendue sur une colonne CSV ou XLSX pour la renommer automatiquement, ou modifiez-la manuellement. Vous pouvez aussi ajouter ou supprimer des headers.",
+    header_overrides_copy_file: "Glissez une étiquette attendue sur une colonne de votre fichier pour la renommer automatiquement, ou modifiez-la manuellement. Vous pouvez aussi ajouter ou supprimer des headers.",
     header_overrides_add: "Ajouter un header",
     header_overrides_reset: "Réinitialiser",
     expected_fields_title: "Étiquettes reconnues",
@@ -292,7 +296,7 @@ const TRANSLATIONS = {
     header_editor_action: "Action",
     header_detected_target: "Reconnaissance",
     header_overrides_placeholder: "Chargez un CSV pour modifier les noms de colonnes.",
-    header_overrides_placeholder_file: "Chargez un fichier CSV ou XLSX pour modifier les noms de colonnes.",
+    header_overrides_placeholder_file: "Chargez un fichier pour modifier les noms de colonnes.",
     header_manual_column: "Header manuel",
     header_default_value_label: "Valeur par defaut",
     header_default_value_placeholder: "Appliquee a toutes les lignes",
@@ -341,9 +345,13 @@ const TRANSLATIONS = {
     no_errors: "Aucune erreur.",
     no_warnings: "Aucun avertissement.",
     unknown_error_csv: "Erreur inconnue pendant la lecture du CSV.",
-    csv_empty: "Le fichier CSV est vide.",
+    csv_empty: "Le fichier est vide.",
     xlsx_parse_error: "Impossible de lire le fichier XLSX.",
     xlsx_missing_sheet: "Aucune feuille n'a été trouvée dans ce fichier XLSX.",
+    supported_formats_html: "Formats acceptés : <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> et <code>PDF</code>. Dans un PDF, le tableau doit contenir du texte (pas un scan).",
+    file_parse_error: "Impossible de lire ce fichier.",
+    no_table_found: "Aucun tableau n'a été trouvé dans ce fichier.",
+    pdf_no_text: "Aucun texte n'a été trouvé dans ce PDF. C'est peut-être un scan : exportez plutôt votre carnet en CSV ou XLSX.",
     loaded_file_fallback: "le fichier chargé",
     error_missing_date_column: "Colonne date introuvable. Ajoutez par exemple `date`, `flight_date` ou `pilotlog_date`.",
     error_missing_registration_column: "Colonne immatriculation introuvable. Ajoutez par exemple `registration`, `tail` ou `ac_reg`.",
@@ -400,19 +408,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Vol d'exemple"
   },
   es: {
-    page_title: "Convertidor CSV de AeroLog",
-    page_title_file: "Convertidor CSV/XLSX de AeroLog",
-    eyebrow: "Herramientas de importación AeroLog",
+    page_title: "Convertidor CSV de AnaLog",
+    page_title_file: "Convertidor de importación de AnaLog",
+    eyebrow: "Herramientas de importación AnaLog",
     language_label: "Idioma",
     hero_title_html: "CSV a <code>Flights.json</code>, <code>Pilots.json</code> y <code>Aircrafts.json</code>",
     hero_copy: "Esta página lee un único archivo CSV, detecta automáticamente las columnas conocidas, valida los campos mínimos requeridos y genera los tres archivos JSON esperados por la app.",
-    hero_title_file_html: "CSV/XLSX a <code>Flights.json</code>, <code>Pilots.json</code> y <code>Aircrafts.json</code>",
-    hero_copy_file: "Esta página lee un archivo CSV o XLSX, detecta automáticamente las columnas conocidas, valida los campos mínimos requeridos y genera los tres archivos JSON esperados por la app.",
+    hero_title_file_html: "Tu libro de vuelo a <code>Flights.json</code>, <code>Pilots.json</code> y <code>Aircrafts.json</code>",
+    hero_copy_file: "Esta página lee un archivo de libro de vuelo (CSV, TXT, XLSX, ODS, HTML o PDF), detecta automáticamente las columnas conocidas, valida los campos mínimos requeridos y genera los tres archivos JSON esperados por la app.",
     choose_csv: "Elegir un CSV",
-    choose_file: "Elegir un CSV o XLSX",
+    choose_file: "Elegir un archivo",
     download_csv_template: "Descargar plantilla CSV",
     download_xlsx_template: "Descargar plantilla XLSX",
-    hero_how_copy_file: "Carga un archivo CSV o XLSX, arrastra las etiquetas esperadas a las columnas correctas, corrige las señales naranjas o rojas y luego descarga los tres archivos JSON.",
+    hero_how_copy_file: "Carga tu archivo, arrastra las etiquetas esperadas a las columnas correctas, corrige las señales naranjas o rojas y luego descarga los tres archivos JSON.",
     output_filenames_html: "Los nombres de salida siempre son <code>Flights.json</code>, <code>Pilots.json</code> y <code>Aircrafts.json</code>.",
     template_hint_html: "En la plantilla CSV, los encabezados obligatorios empiezan por <code>*</code>. En la plantilla XLSX, los encabezados obligatorios están en negrita.",
     default_settings_title: "Ajustes predeterminados",
@@ -433,7 +441,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Los códigos de aeropuerto se conservan tal cual en el JSON, pero la app solo importará vuelos si esos códigos ya existen en su base de aeropuertos.",
     result_title: "Resultado",
     status_no_file: "Ningún archivo cargado.",
-    summary_rows: "Filas CSV/XLSX",
+    summary_rows: "Filas leídas",
     summary_flights: "Vuelos",
     summary_pilots: "Pilotos",
     summary_aircrafts: "Aeronaves",
@@ -442,9 +450,9 @@ const TRANSLATIONS = {
     download_flights: "Descargar Flights.json",
     download_pilots: "Descargar Pilots.json",
     download_aircrafts: "Descargar Aircrafts.json",
-    header_overrides_title_file: "Editor de encabezados CSV/XLSX",
-    header_overrides_copy_file: "Arrastra una etiqueta esperada sobre una columna CSV o XLSX para renombrarla automáticamente, o edítala manualmente. También puedes añadir o eliminar encabezados.",
-    header_overrides_placeholder_file: "Carga un archivo CSV o XLSX para editar los nombres de las columnas.",
+    header_overrides_title_file: "Editor de encabezados",
+    header_overrides_copy_file: "Arrastra una etiqueta esperada sobre una columna de tu archivo para renombrarla automáticamente, o edítala manualmente. También puedes añadir o eliminar encabezados.",
+    header_overrides_placeholder_file: "Carga un archivo para editar los nombres de las columnas.",
     mapping_title: "Asignación de columnas",
     mapping_copy: "Columnas reconocidas automáticamente en el CSV cargado.",
     mapping_target_field: "Campo de destino",
@@ -472,9 +480,13 @@ const TRANSLATIONS = {
     no_errors: "Sin errores.",
     no_warnings: "Sin avisos.",
     unknown_error_csv: "Error desconocido al leer el CSV.",
-    csv_empty: "El archivo CSV está vacío.",
+    csv_empty: "El archivo está vacío.",
     xlsx_parse_error: "No se pudo leer el archivo XLSX.",
     xlsx_missing_sheet: "No se encontró ninguna hoja en este archivo XLSX.",
+    supported_formats_html: "Formatos aceptados: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> y <code>PDF</code>. En un PDF, la tabla debe contener texto (no un escaneo).",
+    file_parse_error: "No se puede leer este archivo.",
+    no_table_found: "No se encontró ninguna tabla en este archivo.",
+    pdf_no_text: "No se encontró texto en este PDF. Puede ser un escaneo: exporta tu libro de vuelo en CSV o XLSX.",
     loaded_file_fallback: "el archivo cargado",
     error_missing_date_column: "No se encontró la columna de fecha. Añade algo como `date`, `flight_date` o `pilotlog_date`.",
     error_missing_registration_column: "No se encontró la columna de matrícula. Añade algo como `registration`, `tail` o `ac_reg`.",
@@ -531,19 +543,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Vuelo de ejemplo"
   },
   de: {
-    page_title: "AeroLog CSV-Konverter",
-    page_title_file: "AeroLog CSV/XLSX-Konverter",
-    eyebrow: "AeroLog-Importwerkzeuge",
+    page_title: "AnaLog CSV-Konverter",
+    page_title_file: "AnaLog-Importkonverter",
+    eyebrow: "AnaLog-Importwerkzeuge",
     language_label: "Sprache",
     hero_title_html: "CSV zu <code>Flights.json</code>, <code>Pilots.json</code> und <code>Aircrafts.json</code>",
     hero_copy: "Diese Seite liest eine einzelne CSV-Datei, erkennt bekannte Spalten automatisch, prüft die erforderlichen Mindestfelder und erzeugt die drei JSON-Dateien, die die App erwartet.",
-    hero_title_file_html: "CSV/XLSX zu <code>Flights.json</code>, <code>Pilots.json</code> und <code>Aircrafts.json</code>",
-    hero_copy_file: "Diese Seite liest eine CSV- oder XLSX-Datei, erkennt bekannte Spalten automatisch, prüft die erforderlichen Mindestfelder und erzeugt die drei JSON-Dateien, die die App erwartet.",
+    hero_title_file_html: "Ihr Flugbuch als <code>Flights.json</code>, <code>Pilots.json</code> und <code>Aircrafts.json</code>",
+    hero_copy_file: "Diese Seite liest eine Flugbuchdatei (CSV, TXT, XLSX, ODS, HTML oder PDF), erkennt bekannte Spalten automatisch, prüft die erforderlichen Mindestfelder und erzeugt die drei JSON-Dateien, die die App erwartet.",
     choose_csv: "CSV auswählen",
-    choose_file: "CSV oder XLSX auswählen",
+    choose_file: "Datei auswählen",
     download_csv_template: "CSV-Vorlage herunterladen",
     download_xlsx_template: "XLSX-Vorlage herunterladen",
-    hero_how_copy_file: "Laden Sie eine CSV- oder XLSX-Datei, ziehen Sie die erwarteten Bezeichnungen auf die richtigen Spalten, beheben Sie orange oder rote Hinweise und laden Sie dann die drei JSON-Dateien herunter.",
+    hero_how_copy_file: "Laden Sie Ihre Datei, ziehen Sie die erwarteten Bezeichnungen auf die richtigen Spalten, beheben Sie orange oder rote Hinweise und laden Sie dann die drei JSON-Dateien herunter.",
     output_filenames_html: "Die Ausgabedateien heißen immer <code>Flights.json</code>, <code>Pilots.json</code> und <code>Aircrafts.json</code>.",
     template_hint_html: "In der CSV-Vorlage beginnen Pflichtfelder mit <code>*</code>. In der XLSX-Vorlage sind Pflichtfelder fett dargestellt.",
     default_settings_title: "Standardwerte",
@@ -564,7 +576,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Flughafencodes bleiben im JSON unverändert, aber die App importiert Flüge nur, wenn diese Codes bereits in ihrer Flughafendatenbank vorhanden sind.",
     result_title: "Ergebnis",
     status_no_file: "Keine Datei geladen.",
-    summary_rows: "CSV/XLSX-Zeilen",
+    summary_rows: "Gelesene Zeilen",
     summary_flights: "Flüge",
     summary_pilots: "Piloten",
     summary_aircrafts: "Flugzeuge",
@@ -573,9 +585,9 @@ const TRANSLATIONS = {
     download_flights: "Flights.json herunterladen",
     download_pilots: "Pilots.json herunterladen",
     download_aircrafts: "Aircrafts.json herunterladen",
-    header_overrides_title_file: "CSV/XLSX-Header-Editor",
-    header_overrides_copy_file: "Ziehen Sie eine erwartete Bezeichnung auf eine CSV- oder XLSX-Spalte, um sie automatisch umzubenennen, oder bearbeiten Sie sie manuell. Sie können auch Header hinzufügen oder entfernen.",
-    header_overrides_placeholder_file: "Laden Sie eine CSV- oder XLSX-Datei, um die Spaltennamen zu bearbeiten.",
+    header_overrides_title_file: "Header-Editor",
+    header_overrides_copy_file: "Ziehen Sie eine erwartete Bezeichnung auf eine Spalte Ihrer Datei, um sie automatisch umzubenennen, oder bearbeiten Sie sie manuell. Sie können auch Header hinzufügen oder entfernen.",
+    header_overrides_placeholder_file: "Laden Sie eine Datei, um Spaltennamen zu bearbeiten.",
     mapping_title: "Spaltenzuordnung",
     mapping_copy: "Automatisch erkannte Spalten in der geladenen CSV.",
     mapping_target_field: "Zielfeld",
@@ -603,9 +615,13 @@ const TRANSLATIONS = {
     no_errors: "Keine Fehler.",
     no_warnings: "Keine Warnungen.",
     unknown_error_csv: "Unbekannter Fehler beim Lesen der CSV.",
-    csv_empty: "Die CSV-Datei ist leer.",
+    csv_empty: "Die Datei ist leer.",
     xlsx_parse_error: "Die XLSX-Datei konnte nicht gelesen werden.",
     xlsx_missing_sheet: "In dieser XLSX-Datei wurde kein Arbeitsblatt gefunden.",
+    supported_formats_html: "Unterstützte Formate: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> und <code>PDF</code>. Bei einem PDF muss die Tabelle Text enthalten (kein Scan).",
+    file_parse_error: "Diese Datei kann nicht gelesen werden.",
+    no_table_found: "In dieser Datei wurde keine Tabelle gefunden.",
+    pdf_no_text: "In diesem PDF wurde kein Text gefunden. Vielleicht ist es ein Scan: Exportieren Sie Ihr Flugbuch stattdessen als CSV oder XLSX.",
     loaded_file_fallback: "die geladene Datei",
     error_missing_date_column: "Datumsspalte nicht gefunden. Fügen Sie z. B. `date`, `flight_date` oder `pilotlog_date` hinzu.",
     error_missing_registration_column: "Kennzeichenspalte nicht gefunden. Fügen Sie z. B. `registration`, `tail` oder `ac_reg` hinzu.",
@@ -662,19 +678,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Beispielflug"
   },
   it: {
-    page_title: "Convertitore CSV AeroLog",
-    page_title_file: "Convertitore CSV/XLSX AeroLog",
-    eyebrow: "Strumenti di importazione AeroLog",
+    page_title: "Convertitore CSV AnaLog",
+    page_title_file: "Convertitore di importazione AnaLog",
+    eyebrow: "Strumenti di importazione AnaLog",
     language_label: "Lingua",
     hero_title_html: "CSV in <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>",
     hero_copy: "Questa pagina legge un singolo file CSV, rileva automaticamente le colonne conosciute, valida i campi minimi richiesti e genera i tre file JSON attesi dall'app.",
-    hero_title_file_html: "CSV/XLSX in <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>",
-    hero_copy_file: "Questa pagina legge un file CSV o XLSX, rileva automaticamente le colonne conosciute, valida i campi minimi richiesti e genera i tre file JSON attesi dall'app.",
+    hero_title_file_html: "Il tuo logbook in <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>",
+    hero_copy_file: "Questa pagina legge un file di logbook (CSV, TXT, XLSX, ODS, HTML o PDF), rileva automaticamente le colonne note, verifica i campi minimi richiesti e genera i tre file JSON attesi dall'app.",
     choose_csv: "Scegli un CSV",
-    choose_file: "Scegli un CSV o XLSX",
+    choose_file: "Scegli un file",
     download_csv_template: "Scarica modello CSV",
     download_xlsx_template: "Scarica modello XLSX",
-    hero_how_copy_file: "Carica un file CSV o XLSX, trascina le etichette previste sulle colonne corrette, correggi i segnali arancioni o rossi e poi scarica i tre file JSON.",
+    hero_how_copy_file: "Carica il tuo file, trascina le etichette previste sulle colonne corrette, correggi i segnali arancioni o rossi e poi scarica i tre file JSON.",
     output_filenames_html: "I nomi dei file di output sono sempre <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>.",
     template_hint_html: "Nel modello CSV, le intestazioni obbligatorie iniziano con <code>*</code>. Nel modello XLSX, le intestazioni obbligatorie sono in grassetto.",
     default_settings_title: "Impostazioni predefinite",
@@ -695,7 +711,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "I codici aeroporto restano invariati nel JSON, ma l'app importerà i voli solo se quei codici esistono già nel suo database aeroporti.",
     result_title: "Risultato",
     status_no_file: "Nessun file caricato.",
-    summary_rows: "Righe CSV/XLSX",
+    summary_rows: "Righe lette",
     summary_flights: "Voli",
     summary_pilots: "Piloti",
     summary_aircrafts: "Aeromobili",
@@ -704,9 +720,9 @@ const TRANSLATIONS = {
     download_flights: "Scarica Flights.json",
     download_pilots: "Scarica Pilots.json",
     download_aircrafts: "Scarica Aircrafts.json",
-    header_overrides_title_file: "Editor header CSV/XLSX",
-    header_overrides_copy_file: "Trascina un'etichetta prevista su una colonna CSV o XLSX per rinominarla automaticamente, oppure modificala manualmente. Puoi anche aggiungere o rimuovere header.",
-    header_overrides_placeholder_file: "Carica un file CSV o XLSX per modificare i nomi delle colonne.",
+    header_overrides_title_file: "Editor header",
+    header_overrides_copy_file: "Trascina un'etichetta prevista su una colonna del tuo file per rinominarla automaticamente, oppure modificala manualmente. Puoi anche aggiungere o rimuovere header.",
+    header_overrides_placeholder_file: "Carica un file per modificare i nomi delle colonne.",
     mapping_title: "Mappatura colonne",
     mapping_copy: "Colonne riconosciute automaticamente nel CSV caricato.",
     mapping_target_field: "Campo di destinazione",
@@ -734,9 +750,13 @@ const TRANSLATIONS = {
     no_errors: "Nessun errore.",
     no_warnings: "Nessun avviso.",
     unknown_error_csv: "Errore sconosciuto durante la lettura del CSV.",
-    csv_empty: "Il file CSV è vuoto.",
+    csv_empty: "Il file è vuoto.",
     xlsx_parse_error: "Impossibile leggere il file XLSX.",
     xlsx_missing_sheet: "Nessun foglio trovato in questo file XLSX.",
+    supported_formats_html: "Formati accettati: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> e <code>PDF</code>. In un PDF la tabella deve contenere testo (non una scansione).",
+    file_parse_error: "Impossibile leggere questo file.",
+    no_table_found: "Nessuna tabella trovata in questo file.",
+    pdf_no_text: "Nessun testo trovato in questo PDF. Potrebbe essere una scansione: esporta il logbook in CSV o XLSX.",
     loaded_file_fallback: "il file caricato",
     error_missing_date_column: "Colonna data non trovata. Aggiungi qualcosa come `date`, `flight_date` o `pilotlog_date`.",
     error_missing_registration_column: "Colonna immatricolazione non trovata. Aggiungi qualcosa come `registration`, `tail` o `ac_reg`.",
@@ -793,19 +813,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Volo di esempio"
   },
   pt: {
-    page_title: "Conversor CSV AeroLog",
-    page_title_file: "Conversor CSV/XLSX AeroLog",
-    eyebrow: "Ferramentas de importação AeroLog",
+    page_title: "Conversor CSV AnaLog",
+    page_title_file: "Conversor de importação AnaLog",
+    eyebrow: "Ferramentas de importação AnaLog",
     language_label: "Idioma",
     hero_title_html: "CSV para <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>",
     hero_copy: "Esta página lê um único arquivo CSV, detecta automaticamente colunas conhecidas, valida os campos mínimos obrigatórios e gera os três arquivos JSON esperados pelo app.",
-    hero_title_file_html: "CSV/XLSX para <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>",
-    hero_copy_file: "Esta página lê um arquivo CSV ou XLSX, detecta automaticamente colunas conhecidas, valida os campos mínimos obrigatórios e gera os três arquivos JSON esperados pelo app.",
+    hero_title_file_html: "Seu diário de bordo para <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>",
+    hero_copy_file: "Esta página lê um arquivo de diário de bordo (CSV, TXT, XLSX, ODS, HTML ou PDF), detecta automaticamente as colunas conhecidas, valida os campos mínimos obrigatórios e gera os três arquivos JSON esperados pelo app.",
     choose_csv: "Escolher um CSV",
-    choose_file: "Escolher um CSV ou XLSX",
+    choose_file: "Escolher um arquivo",
     download_csv_template: "Baixar modelo CSV",
     download_xlsx_template: "Baixar modelo XLSX",
-    hero_how_copy_file: "Carregue um arquivo CSV ou XLSX, arraste os rótulos esperados para as colunas corretas, corrija os sinais laranja ou vermelhos e depois baixe os três arquivos JSON.",
+    hero_how_copy_file: "Carregue seu arquivo, arraste os rótulos esperados para as colunas corretas, corrija os sinais laranja ou vermelhos e depois baixe os três arquivos JSON.",
     output_filenames_html: "Os nomes de saída são sempre <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>.",
     template_hint_html: "No modelo CSV, os cabeçalhos obrigatórios começam com <code>*</code>. No modelo XLSX, os cabeçalhos obrigatórios estão em negrito.",
     default_settings_title: "Configurações padrão",
@@ -826,7 +846,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Os códigos de aeroporto são mantidos como estão no JSON, mas o app só importará voos se esses códigos já existirem no banco de aeroportos.",
     result_title: "Resultado",
     status_no_file: "Nenhum arquivo carregado.",
-    summary_rows: "Linhas CSV/XLSX",
+    summary_rows: "Linhas lidas",
     summary_flights: "Voos",
     summary_pilots: "Pilotos",
     summary_aircrafts: "Aeronaves",
@@ -835,9 +855,9 @@ const TRANSLATIONS = {
     download_flights: "Baixar Flights.json",
     download_pilots: "Baixar Pilots.json",
     download_aircrafts: "Baixar Aircrafts.json",
-    header_overrides_title_file: "Editor de cabeçalhos CSV/XLSX",
-    header_overrides_copy_file: "Arraste um rótulo esperado para uma coluna CSV ou XLSX para renomeá-la automaticamente, ou edite manualmente. Você também pode adicionar ou remover cabeçalhos.",
-    header_overrides_placeholder_file: "Carregue um arquivo CSV ou XLSX para editar os nomes das colunas.",
+    header_overrides_title_file: "Editor de cabeçalhos",
+    header_overrides_copy_file: "Arraste um rótulo esperado para uma coluna do seu arquivo para renomeá-la automaticamente, ou edite manualmente. Você também pode adicionar ou remover cabeçalhos.",
+    header_overrides_placeholder_file: "Carregue um arquivo para editar os nomes das colunas.",
     mapping_title: "Mapeamento de colunas",
     mapping_copy: "Colunas reconhecidas automaticamente no CSV carregado.",
     mapping_target_field: "Campo de destino",
@@ -865,9 +885,13 @@ const TRANSLATIONS = {
     no_errors: "Sem erros.",
     no_warnings: "Sem avisos.",
     unknown_error_csv: "Erro desconhecido ao ler o CSV.",
-    csv_empty: "O arquivo CSV está vazio.",
+    csv_empty: "O arquivo está vazio.",
     xlsx_parse_error: "Não foi possível ler o arquivo XLSX.",
     xlsx_missing_sheet: "Nenhuma planilha foi encontrada neste arquivo XLSX.",
+    supported_formats_html: "Formatos aceitos: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> e <code>PDF</code>. Em um PDF, a tabela deve conter texto (não uma digitalização).",
+    file_parse_error: "Não foi possível ler este arquivo.",
+    no_table_found: "Nenhuma tabela foi encontrada neste arquivo.",
+    pdf_no_text: "Nenhum texto foi encontrado neste PDF. Pode ser uma digitalização: exporte seu diário de bordo em CSV ou XLSX.",
     loaded_file_fallback: "o arquivo carregado",
     error_missing_date_column: "Coluna de data não encontrada. Adicione algo como `date`, `flight_date` ou `pilotlog_date`.",
     error_missing_registration_column: "Coluna de matrícula não encontrada. Adicione algo como `registration`, `tail` ou `ac_reg`.",
@@ -924,19 +948,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Voo de exemplo"
   },
   nl: {
-    page_title: "AeroLog CSV-converter",
-    page_title_file: "AeroLog CSV/XLSX-converter",
-    eyebrow: "AeroLog-importhulpmiddelen",
+    page_title: "AnaLog CSV-converter",
+    page_title_file: "AnaLog-importconverter",
+    eyebrow: "AnaLog-importhulpmiddelen",
     language_label: "Taal",
     hero_title_html: "CSV naar <code>Flights.json</code>, <code>Pilots.json</code> en <code>Aircrafts.json</code>",
     hero_copy: "Deze pagina leest één CSV-bestand, herkent bekende kolommen automatisch, controleert de minimaal vereiste velden en genereert de drie JSON-bestanden die de app verwacht.",
-    hero_title_file_html: "CSV/XLSX naar <code>Flights.json</code>, <code>Pilots.json</code> en <code>Aircrafts.json</code>",
-    hero_copy_file: "Deze pagina leest één CSV- of XLSX-bestand, herkent bekende kolommen automatisch, controleert de minimaal vereiste velden en genereert de drie JSON-bestanden die de app verwacht.",
+    hero_title_file_html: "Je logboek naar <code>Flights.json</code>, <code>Pilots.json</code> en <code>Aircrafts.json</code>",
+    hero_copy_file: "Deze pagina leest een logboekbestand (CSV, TXT, XLSX, ODS, HTML of PDF), herkent bekende kolommen automatisch, controleert de minimaal vereiste velden en genereert de drie JSON-bestanden die de app verwacht.",
     choose_csv: "Kies een CSV",
-    choose_file: "Kies een CSV of XLSX",
+    choose_file: "Kies een bestand",
     download_csv_template: "CSV-sjabloon downloaden",
     download_xlsx_template: "XLSX-sjabloon downloaden",
-    hero_how_copy_file: "Laad een CSV- of XLSX-bestand, sleep de verwachte labels naar de juiste kolommen, los oranje of rode signalen op en download daarna de drie JSON-bestanden.",
+    hero_how_copy_file: "Laad je bestand, sleep de verwachte labels naar de juiste kolommen, los oranje of rode signalen op en download daarna de drie JSON-bestanden.",
     output_filenames_html: "De uitvoernamen zijn altijd <code>Flights.json</code>, <code>Pilots.json</code> en <code>Aircrafts.json</code>.",
     template_hint_html: "In het CSV-sjabloon beginnen verplichte kopteksten met <code>*</code>. In het XLSX-sjabloon zijn verplichte kopteksten vetgedrukt.",
     default_settings_title: "Standaardinstellingen",
@@ -957,7 +981,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Luchthavencodes blijven ongewijzigd in de JSON, maar de app importeert alleen vluchten als die codes al in de luchthaven-database bestaan.",
     result_title: "Resultaat",
     status_no_file: "Geen bestand geladen.",
-    summary_rows: "CSV/XLSX-rijen",
+    summary_rows: "Gelezen rijen",
     summary_flights: "Vluchten",
     summary_pilots: "Piloten",
     summary_aircrafts: "Vliegtuigen",
@@ -966,9 +990,9 @@ const TRANSLATIONS = {
     download_flights: "Flights.json downloaden",
     download_pilots: "Pilots.json downloaden",
     download_aircrafts: "Aircrafts.json downloaden",
-    header_overrides_title_file: "CSV/XLSX-headereditor",
-    header_overrides_copy_file: "Sleep een verwacht label naar een CSV- of XLSX-kolom om deze automatisch te hernoemen, of wijzig het handmatig. Je kunt ook kopteksten toevoegen of verwijderen.",
-    header_overrides_placeholder_file: "Laad een CSV- of XLSX-bestand om kolomnamen te bewerken.",
+    header_overrides_title_file: "Headereditor",
+    header_overrides_copy_file: "Sleep een verwacht label naar een kolom van je bestand om deze automatisch te hernoemen, of wijzig het handmatig. Je kunt ook kopteksten toevoegen of verwijderen.",
+    header_overrides_placeholder_file: "Laad een bestand om kolomnamen te bewerken.",
     mapping_title: "Kolomkoppeling",
     mapping_copy: "Automatisch herkende kolommen in de geladen CSV.",
     mapping_target_field: "Doelveld",
@@ -996,9 +1020,13 @@ const TRANSLATIONS = {
     no_errors: "Geen fouten.",
     no_warnings: "Geen waarschuwingen.",
     unknown_error_csv: "Onbekende fout tijdens het lezen van de CSV.",
-    csv_empty: "Het CSV-bestand is leeg.",
+    csv_empty: "Het bestand is leeg.",
     xlsx_parse_error: "Het XLSX-bestand kon niet worden gelezen.",
     xlsx_missing_sheet: "Er is geen werkblad gevonden in dit XLSX-bestand.",
+    supported_formats_html: "Ondersteunde formaten: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> en <code>PDF</code>. In een PDF moet de tabel tekst bevatten (geen scan).",
+    file_parse_error: "Dit bestand kan niet worden gelezen.",
+    no_table_found: "Er is geen tabel gevonden in dit bestand.",
+    pdf_no_text: "Er is geen tekst gevonden in deze PDF. Mogelijk is het een scan: exporteer je logboek liever als CSV of XLSX.",
     loaded_file_fallback: "het geladen bestand",
     error_missing_date_column: "Datumkolom niet gevonden. Voeg iets toe als `date`, `flight_date` of `pilotlog_date`.",
     error_missing_registration_column: "Registratiekolom niet gevonden. Voeg iets toe als `registration`, `tail` of `ac_reg`.",
@@ -1055,19 +1083,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Voorbeeldvlucht"
   },
   pl: {
-    page_title: "Konwerter CSV AeroLog",
-    page_title_file: "Konwerter CSV/XLSX AeroLog",
-    eyebrow: "Narzędzia importu AeroLog",
+    page_title: "Konwerter CSV AnaLog",
+    page_title_file: "Konwerter importu AnaLog",
+    eyebrow: "Narzędzia importu AnaLog",
     language_label: "Język",
     hero_title_html: "CSV do <code>Flights.json</code>, <code>Pilots.json</code> i <code>Aircrafts.json</code>",
     hero_copy: "Ta strona odczytuje pojedynczy plik CSV, automatycznie wykrywa znane kolumny, sprawdza minimalne wymagane pola i generuje trzy pliki JSON oczekiwane przez aplikację.",
-    hero_title_file_html: "CSV/XLSX do <code>Flights.json</code>, <code>Pilots.json</code> i <code>Aircrafts.json</code>",
-    hero_copy_file: "Ta strona odczytuje plik CSV lub XLSX, automatycznie wykrywa znane kolumny, sprawdza minimalne wymagane pola i generuje trzy pliki JSON oczekiwane przez aplikację.",
+    hero_title_file_html: "Twój dziennik lotów do <code>Flights.json</code>, <code>Pilots.json</code> i <code>Aircrafts.json</code>",
+    hero_copy_file: "Ta strona odczytuje plik dziennika lotów (CSV, TXT, XLSX, ODS, HTML lub PDF), automatycznie wykrywa znane kolumny, sprawdza minimalne wymagane pola i generuje trzy pliki JSON oczekiwane przez aplikację.",
     choose_csv: "Wybierz plik CSV",
-    choose_file: "Wybierz plik CSV lub XLSX",
+    choose_file: "Wybierz plik",
     download_csv_template: "Pobierz szablon CSV",
     download_xlsx_template: "Pobierz szablon XLSX",
-    hero_how_copy_file: "Wczytaj plik CSV lub XLSX, przeciągnij oczekiwane etykiety na właściwe kolumny, popraw pomarańczowe lub czerwone sygnały, a następnie pobierz trzy pliki JSON.",
+    hero_how_copy_file: "Wczytaj swój plik, przeciągnij oczekiwane etykiety na właściwe kolumny, popraw pomarańczowe lub czerwone sygnały, a następnie pobierz trzy pliki JSON.",
     output_filenames_html: "Nazwy plików wyjściowych to zawsze <code>Flights.json</code>, <code>Pilots.json</code> i <code>Aircrafts.json</code>.",
     template_hint_html: "W szablonie CSV wymagane nagłówki zaczynają się od <code>*</code>. W szablonie XLSX wymagane nagłówki są pogrubione.",
     default_settings_title: "Ustawienia domyślne",
@@ -1088,7 +1116,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Kody lotnisk pozostają bez zmian w JSON, ale aplikacja zaimportuje loty tylko wtedy, gdy kody już istnieją w bazie lotnisk.",
     result_title: "Wynik",
     status_no_file: "Nie wczytano pliku.",
-    summary_rows: "Wiersze CSV/XLSX",
+    summary_rows: "Odczytane wiersze",
     summary_flights: "Loty",
     summary_pilots: "Piloci",
     summary_aircrafts: "Statki powietrzne",
@@ -1097,9 +1125,9 @@ const TRANSLATIONS = {
     download_flights: "Pobierz Flights.json",
     download_pilots: "Pobierz Pilots.json",
     download_aircrafts: "Pobierz Aircrafts.json",
-    header_overrides_title_file: "Edytor nagłówków CSV/XLSX",
-    header_overrides_copy_file: "Przeciągnij oczekiwaną etykietę na kolumnę CSV lub XLSX, aby automatycznie zmienić jej nazwę, albo edytuj ją ręcznie. Możesz też dodawać i usuwać nagłówki.",
-    header_overrides_placeholder_file: "Wczytaj plik CSV lub XLSX, aby edytować nazwy kolumn.",
+    header_overrides_title_file: "Edytor nagłówków",
+    header_overrides_copy_file: "Przeciągnij oczekiwaną etykietę na kolumnę swojego pliku, aby automatycznie zmienić jej nazwę, albo edytuj ją ręcznie. Możesz też dodawać i usuwać nagłówki.",
+    header_overrides_placeholder_file: "Wczytaj plik, aby edytować nazwy kolumn.",
     mapping_title: "Mapowanie kolumn",
     mapping_copy: "Kolumny rozpoznane automatycznie we wczytanym CSV.",
     mapping_target_field: "Pole docelowe",
@@ -1127,9 +1155,13 @@ const TRANSLATIONS = {
     no_errors: "Brak błędów.",
     no_warnings: "Brak ostrzeżeń.",
     unknown_error_csv: "Nieznany błąd podczas odczytu CSV.",
-    csv_empty: "Plik CSV jest pusty.",
+    csv_empty: "Plik jest pusty.",
     xlsx_parse_error: "Nie udało się odczytać pliku XLSX.",
     xlsx_missing_sheet: "Nie znaleziono arkusza w tym pliku XLSX.",
+    supported_formats_html: "Obsługiwane formaty: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> i <code>PDF</code>. W pliku PDF tabela musi zawierać tekst (nie skan).",
+    file_parse_error: "Nie można odczytać tego pliku.",
+    no_table_found: "W tym pliku nie znaleziono tabeli.",
+    pdf_no_text: "W tym pliku PDF nie znaleziono tekstu. Może to być skan: wyeksportuj dziennik lotów do CSV lub XLSX.",
     loaded_file_fallback: "wczytany plik",
     error_missing_date_column: "Nie znaleziono kolumny z datą. Dodaj np. `date`, `flight_date` lub `pilotlog_date`.",
     error_missing_registration_column: "Nie znaleziono kolumny rejestracji. Dodaj np. `registration`, `tail` lub `ac_reg`.",
@@ -1186,19 +1218,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Przykładowy lot"
   },
   tr: {
-    page_title: "AeroLog CSV Dönüştürücü",
-    page_title_file: "AeroLog CSV/XLSX Dönüştürücü",
-    eyebrow: "AeroLog içe aktarma araçları",
+    page_title: "AnaLog CSV Dönüştürücü",
+    page_title_file: "AnaLog içe aktarma dönüştürücüsü",
+    eyebrow: "AnaLog içe aktarma araçları",
     language_label: "Dil",
     hero_title_html: "CSV'den <code>Flights.json</code>, <code>Pilots.json</code> ve <code>Aircrafts.json</code>",
     hero_copy: "Bu sayfa tek bir CSV dosyasını okur, bilinen sütunları otomatik algılar, gerekli asgari alanları doğrular ve uygulamanın beklediği üç JSON dosyasını üretir.",
-    hero_title_file_html: "CSV/XLSX'ten <code>Flights.json</code>, <code>Pilots.json</code> ve <code>Aircrafts.json</code>",
-    hero_copy_file: "Bu sayfa bir CSV veya XLSX dosyasını okur, bilinen sütunları otomatik algılar, gerekli asgari alanları doğrular ve uygulamanın beklediği üç JSON dosyasını üretir.",
+    hero_title_file_html: "Uçuş defterinizden <code>Flights.json</code>, <code>Pilots.json</code> ve <code>Aircrafts.json</code>",
+    hero_copy_file: "Bu sayfa bir uçuş defteri dosyasını (CSV, TXT, XLSX, ODS, HTML veya PDF) okur, bilinen sütunları otomatik algılar, gerekli asgari alanları doğrular ve uygulamanın beklediği üç JSON dosyasını oluşturur.",
     choose_csv: "CSV seç",
-    choose_file: "CSV veya XLSX seç",
+    choose_file: "Dosya seç",
     download_csv_template: "CSV şablonunu indir",
     download_xlsx_template: "XLSX şablonunu indir",
-    hero_how_copy_file: "Bir CSV veya XLSX dosyası yükleyin, beklenen etiketleri doğru sütunlara sürükleyin, turuncu veya kırmızı sinyalleri düzeltin ve ardından üç JSON dosyasını indirin.",
+    hero_how_copy_file: "Dosyanızı yükleyin, beklenen etiketleri doğru sütunlara sürükleyin, turuncu veya kırmızı sinyalleri düzeltin ve ardından üç JSON dosyasını indirin.",
     output_filenames_html: "Çıktı dosya adları her zaman <code>Flights.json</code>, <code>Pilots.json</code> ve <code>Aircrafts.json</code> olur.",
     template_hint_html: "CSV şablonunda zorunlu başlıklar <code>*</code> ile başlar. XLSX şablonunda zorunlu başlıklar kalın yazılır.",
     default_settings_title: "Varsayılan ayarlar",
@@ -1219,7 +1251,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Havalimanı kodları JSON'da olduğu gibi tutulur, ancak uygulama bu kodlar havalimanı veritabanında zaten varsa uçuşları içe aktarır.",
     result_title: "Sonuç",
     status_no_file: "Dosya yüklenmedi.",
-    summary_rows: "CSV/XLSX satırları",
+    summary_rows: "Okunan satırlar",
     summary_flights: "Uçuşlar",
     summary_pilots: "Pilotlar",
     summary_aircrafts: "Uçaklar",
@@ -1228,9 +1260,9 @@ const TRANSLATIONS = {
     download_flights: "Flights.json indir",
     download_pilots: "Pilots.json indir",
     download_aircrafts: "Aircrafts.json indir",
-    header_overrides_title_file: "CSV/XLSX başlık düzenleyici",
-    header_overrides_copy_file: "Beklenen bir etiketi bir CSV veya XLSX sütununun üzerine sürükleyerek onu otomatik yeniden adlandırın ya da elle düzenleyin. Ayrıca başlık ekleyebilir veya kaldırabilirsiniz.",
-    header_overrides_placeholder_file: "Sütun adlarını düzenlemek için bir CSV veya XLSX dosyası yükleyin.",
+    header_overrides_title_file: "Başlık düzenleyici",
+    header_overrides_copy_file: "Beklenen bir etiketi dosyanızdaki bir sütunun üzerine sürükleyerek onu otomatik yeniden adlandırın ya da elle düzenleyin. Ayrıca başlık ekleyebilir veya kaldırabilirsiniz.",
+    header_overrides_placeholder_file: "Sütun adlarını düzenlemek için bir dosya yükleyin.",
     mapping_title: "Sütun eşleme",
     mapping_copy: "Yüklenen CSV içindeki otomatik tanınan sütunlar.",
     mapping_target_field: "Hedef alan",
@@ -1258,9 +1290,13 @@ const TRANSLATIONS = {
     no_errors: "Hata yok.",
     no_warnings: "Uyarı yok.",
     unknown_error_csv: "CSV okunurken bilinmeyen hata.",
-    csv_empty: "CSV dosyası boş.",
+    csv_empty: "Dosya boş.",
     xlsx_parse_error: "XLSX dosyası okunamadı.",
     xlsx_missing_sheet: "Bu XLSX dosyasında çalışma sayfası bulunamadı.",
+    supported_formats_html: "Desteklenen biçimler: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> ve <code>PDF</code>. PDF'de tablo metin içermelidir (taranmış belge olmamalıdır).",
+    file_parse_error: "Bu dosya okunamıyor.",
+    no_table_found: "Bu dosyada tablo bulunamadı.",
+    pdf_no_text: "Bu PDF'de metin bulunamadı. Taranmış bir belge olabilir: uçuş defterinizi CSV veya XLSX olarak dışa aktarın.",
     loaded_file_fallback: "yüklenen dosya",
     error_missing_date_column: "Tarih sütunu bulunamadı. `date`, `flight_date` veya `pilotlog_date` gibi bir ad ekleyin.",
     error_missing_registration_column: "Tescil sütunu bulunamadı. `registration`, `tail` veya `ac_reg` gibi bir ad ekleyin.",
@@ -1317,19 +1353,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Örnek uçuş"
   },
   ru: {
-    page_title: "Конвертер CSV AeroLog",
-    page_title_file: "Конвертер CSV/XLSX AeroLog",
-    eyebrow: "Инструменты импорта AeroLog",
+    page_title: "Конвертер CSV AnaLog",
+    page_title_file: "Конвертер импорта AnaLog",
+    eyebrow: "Инструменты импорта AnaLog",
     language_label: "Язык",
     hero_title_html: "CSV в <code>Flights.json</code>, <code>Pilots.json</code> и <code>Aircrafts.json</code>",
     hero_copy: "Эта страница читает один CSV-файл, автоматически распознает известные столбцы, проверяет минимально обязательные поля и формирует три JSON-файла, ожидаемые приложением.",
-    hero_title_file_html: "CSV/XLSX в <code>Flights.json</code>, <code>Pilots.json</code> и <code>Aircrafts.json</code>",
-    hero_copy_file: "Эта страница читает CSV- или XLSX-файл, автоматически распознает известные столбцы, проверяет минимально обязательные поля и формирует три JSON-файла, ожидаемые приложением.",
+    hero_title_file_html: "Ваш лётный журнал в <code>Flights.json</code>, <code>Pilots.json</code> и <code>Aircrafts.json</code>",
+    hero_copy_file: "Эта страница читает файл лётного журнала (CSV, TXT, XLSX, ODS, HTML или PDF), автоматически распознаёт известные столбцы, проверяет минимально необходимые поля и создаёт три JSON-файла, которые ожидает приложение.",
     choose_csv: "Выбрать CSV",
-    choose_file: "Выбрать CSV или XLSX",
+    choose_file: "Выбрать файл",
     download_csv_template: "Скачать шаблон CSV",
     download_xlsx_template: "Скачать шаблон XLSX",
-    hero_how_copy_file: "Загрузите CSV- или XLSX-файл, перетащите ожидаемые метки на нужные столбцы, исправьте оранжевые или красные сигналы, а затем скачайте три JSON-файла.",
+    hero_how_copy_file: "Загрузите свой файл, перетащите ожидаемые метки на нужные столбцы, исправьте оранжевые или красные сигналы, а затем скачайте три JSON-файла.",
     output_filenames_html: "Имена выходных файлов всегда: <code>Flights.json</code>, <code>Pilots.json</code> и <code>Aircrafts.json</code>.",
     template_hint_html: "В шаблоне CSV обязательные заголовки начинаются с <code>*</code>. В шаблоне XLSX обязательные заголовки выделены жирным.",
     default_settings_title: "Значения по умолчанию",
@@ -1350,7 +1386,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "Коды аэропортов сохраняются в JSON как есть, но приложение импортирует полеты только если эти коды уже существуют в его базе аэропортов.",
     result_title: "Результат",
     status_no_file: "Файл не загружен.",
-    summary_rows: "Строки CSV/XLSX",
+    summary_rows: "Прочитано строк",
     summary_flights: "Полеты",
     summary_pilots: "Пилоты",
     summary_aircrafts: "ВС",
@@ -1359,9 +1395,9 @@ const TRANSLATIONS = {
     download_flights: "Скачать Flights.json",
     download_pilots: "Скачать Pilots.json",
     download_aircrafts: "Скачать Aircrafts.json",
-    header_overrides_title_file: "Редактор заголовков CSV/XLSX",
-    header_overrides_copy_file: "Перетащите ожидаемую метку на столбец CSV или XLSX, чтобы автоматически переименовать его, либо измените название вручную. Вы также можете добавлять или удалять заголовки.",
-    header_overrides_placeholder_file: "Загрузите CSV- или XLSX-файл, чтобы изменить названия столбцов.",
+    header_overrides_title_file: "Редактор заголовков",
+    header_overrides_copy_file: "Перетащите ожидаемую метку на столбец вашего файла, чтобы автоматически переименовать его, либо измените название вручную. Вы также можете добавлять или удалять заголовки.",
+    header_overrides_placeholder_file: "Загрузите файл, чтобы изменить названия столбцов.",
     mapping_title: "Сопоставление столбцов",
     mapping_copy: "Столбцы, автоматически распознанные во загруженном CSV.",
     mapping_target_field: "Целевое поле",
@@ -1389,9 +1425,13 @@ const TRANSLATIONS = {
     no_errors: "Ошибок нет.",
     no_warnings: "Предупреждений нет.",
     unknown_error_csv: "Неизвестная ошибка при чтении CSV.",
-    csv_empty: "CSV-файл пуст.",
+    csv_empty: "Файл пуст.",
     xlsx_parse_error: "Не удалось прочитать XLSX-файл.",
     xlsx_missing_sheet: "В этом XLSX-файле не найден ни один лист.",
+    supported_formats_html: "Поддерживаемые форматы: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> и <code>PDF</code>. В PDF таблица должна содержать текст (не скан).",
+    file_parse_error: "Не удалось прочитать этот файл.",
+    no_table_found: "В этом файле не найдена таблица.",
+    pdf_no_text: "В этом PDF не найден текст. Возможно, это скан: экспортируйте журнал в CSV или XLSX.",
     loaded_file_fallback: "загруженный файл",
     error_missing_date_column: "Столбец даты не найден. Добавьте что-то вроде `date`, `flight_date` или `pilotlog_date`.",
     error_missing_registration_column: "Столбец регистрации не найден. Добавьте что-то вроде `registration`, `tail` или `ac_reg`.",
@@ -1448,19 +1488,19 @@ const TRANSLATIONS = {
     template_sample_remark: "Пример полета"
   },
   ar: {
-    page_title: "محول CSV من AeroLog",
-    page_title_file: "محول CSV/XLSX من AeroLog",
-    eyebrow: "أدوات استيراد AeroLog",
+    page_title: "محول CSV من AnaLog",
+    page_title_file: "محول الاستيراد من AnaLog",
+    eyebrow: "أدوات استيراد AnaLog",
     language_label: "اللغة",
     hero_title_html: "من CSV إلى <code>Flights.json</code> و<code>Pilots.json</code> و<code>Aircrafts.json</code>",
     hero_copy: "تقرأ هذه الصفحة ملف CSV واحدًا، وتتعرف تلقائيًا على الأعمدة المعروفة، وتتحقق من الحد الأدنى من الحقول المطلوبة، ثم تنشئ ملفات JSON الثلاثة التي يتوقعها التطبيق.",
-    hero_title_file_html: "من CSV/XLSX إلى <code>Flights.json</code> و<code>Pilots.json</code> و<code>Aircrafts.json</code>",
-    hero_copy_file: "تقرأ هذه الصفحة ملف CSV أو XLSX، وتتعرف تلقائيًا على الأعمدة المعروفة، وتتحقق من الحد الأدنى من الحقول المطلوبة، ثم تنشئ ملفات JSON الثلاثة التي يتوقعها التطبيق.",
+    hero_title_file_html: "من سجل رحلاتك إلى <code>Flights.json</code> و<code>Pilots.json</code> و<code>Aircrafts.json</code>",
+    hero_copy_file: "تقرأ هذه الصفحة ملف سجل رحلات واحدًا (CSV أو TXT أو XLSX أو ODS أو HTML أو PDF)، وتتعرف تلقائيًا على الأعمدة المعروفة، وتتحقق من الحد الأدنى من الحقول المطلوبة، ثم تنشئ ملفات JSON الثلاثة التي يتوقعها التطبيق.",
     choose_csv: "اختر ملف CSV",
-    choose_file: "اختر ملف CSV أو XLSX",
+    choose_file: "اختر ملفًا",
     download_csv_template: "تنزيل قالب CSV",
     download_xlsx_template: "تنزيل قالب XLSX",
-    hero_how_copy_file: "حمّل ملف CSV أو XLSX، واسحب التسميات المتوقعة إلى الأعمدة الصحيحة، وصحّح الإشارات البرتقالية أو الحمراء، ثم نزّل ملفات JSON الثلاثة.",
+    hero_how_copy_file: "حمّل ملفك، واسحب التسميات المتوقعة إلى الأعمدة الصحيحة، وصحّح الإشارات البرتقالية أو الحمراء، ثم نزّل ملفات JSON الثلاثة.",
     output_filenames_html: "أسماء ملفات الإخراج تكون دائمًا <code>Flights.json</code> و<code>Pilots.json</code> و<code>Aircrafts.json</code>.",
     template_hint_html: "في قالب CSV، تبدأ العناوين المطلوبة بـ <code>*</code>. وفي قالب XLSX، تكون العناوين المطلوبة بخط عريض.",
     default_settings_title: "الإعدادات الافتراضية",
@@ -1481,7 +1521,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "تُحفظ رموز المطارات كما هي في JSON، لكن التطبيق سيستورد الرحلات فقط إذا كانت هذه الرموز موجودة بالفعل في قاعدة بيانات المطارات.",
     result_title: "النتيجة",
     status_no_file: "لم يتم تحميل ملف.",
-    summary_rows: "صفوف CSV/XLSX",
+    summary_rows: "الصفوف المقروءة",
     summary_flights: "الرحلات",
     summary_pilots: "الطيارون",
     summary_aircrafts: "الطائرات",
@@ -1490,9 +1530,9 @@ const TRANSLATIONS = {
     download_flights: "تنزيل Flights.json",
     download_pilots: "تنزيل Pilots.json",
     download_aircrafts: "تنزيل Aircrafts.json",
-    header_overrides_title_file: "محرر رؤوس CSV/XLSX",
-    header_overrides_copy_file: "اسحب تسمية متوقعة إلى عمود CSV أو XLSX لإعادة تسميته تلقائيًا، أو عدّله يدويًا. يمكنك أيضًا إضافة الرؤوس أو حذفها.",
-    header_overrides_placeholder_file: "حمّل ملف CSV أو XLSX لتعديل أسماء الأعمدة.",
+    header_overrides_title_file: "محرر الرؤوس",
+    header_overrides_copy_file: "اسحب تسمية متوقعة إلى عمود في ملفك لإعادة تسميته تلقائيًا، أو عدّله يدويًا. يمكنك أيضًا إضافة الرؤوس أو حذفها.",
+    header_overrides_placeholder_file: "حمّل ملفًا لتعديل أسماء الأعمدة.",
     mapping_title: "مطابقة الأعمدة",
     mapping_copy: "الأعمدة التي تم التعرف عليها تلقائيًا في ملف CSV المحمّل.",
     mapping_target_field: "الحقل الهدف",
@@ -1520,9 +1560,13 @@ const TRANSLATIONS = {
     no_errors: "لا توجد أخطاء.",
     no_warnings: "لا توجد تحذيرات.",
     unknown_error_csv: "خطأ غير معروف أثناء قراءة CSV.",
-    csv_empty: "ملف CSV فارغ.",
+    csv_empty: "الملف فارغ.",
     xlsx_parse_error: "تعذر قراءة ملف XLSX.",
     xlsx_missing_sheet: "لم يتم العثور على أي ورقة في ملف XLSX هذا.",
+    supported_formats_html: "الصيغ المقبولة: <code>CSV</code> و<code>TSV</code> و<code>TXT</code> و<code>XLSX</code> و<code>ODS</code> و<code>HTML</code> و<code>PDF</code>. في ملف PDF يجب أن يحتوي الجدول على نص (وليس صورة ممسوحة ضوئيًا).",
+    file_parse_error: "تعذّرت قراءة هذا الملف.",
+    no_table_found: "لم يُعثر على أي جدول في هذا الملف.",
+    pdf_no_text: "لم يُعثر على نص في ملف PDF هذا. قد يكون صورة ممسوحة ضوئيًا: صدّر سجل رحلاتك بصيغة CSV أو XLSX بدلًا من ذلك.",
     loaded_file_fallback: "الملف المحمّل",
     error_missing_date_column: "لم يتم العثور على عمود التاريخ. أضف اسمًا مثل `date` أو `flight_date` أو `pilotlog_date`.",
     error_missing_registration_column: "لم يتم العثور على عمود التسجيل. أضف اسمًا مثل `registration` أو `tail` أو `ac_reg`.",
@@ -1579,19 +1623,19 @@ const TRANSLATIONS = {
     template_sample_remark: "رحلة تجريبية"
   },
   hi: {
-    page_title: "AeroLog CSV कन्वर्टर",
-    page_title_file: "AeroLog CSV/XLSX कन्वर्टर",
-    eyebrow: "AeroLog आयात उपकरण",
+    page_title: "AnaLog CSV कन्वर्टर",
+    page_title_file: "AnaLog इम्पोर्ट कन्वर्टर",
+    eyebrow: "AnaLog आयात उपकरण",
     language_label: "भाषा",
     hero_title_html: "CSV से <code>Flights.json</code>, <code>Pilots.json</code> और <code>Aircrafts.json</code>",
     hero_copy: "यह पेज एक CSV फ़ाइल पढ़ता है, ज्ञात कॉलम अपने आप पहचानता है, न्यूनतम आवश्यक फ़ील्ड जाँचता है और ऐप के लिए अपेक्षित तीन JSON फ़ाइलें बनाता है।",
-    hero_title_file_html: "CSV/XLSX से <code>Flights.json</code>, <code>Pilots.json</code> और <code>Aircrafts.json</code>",
-    hero_copy_file: "यह पेज एक CSV या XLSX फ़ाइल पढ़ता है, ज्ञात कॉलम अपने आप पहचानता है, न्यूनतम आवश्यक फ़ील्ड जाँचता है और ऐप के लिए अपेक्षित तीन JSON फ़ाइलें बनाता है।",
+    hero_title_file_html: "आपकी लॉगबुक से <code>Flights.json</code>, <code>Pilots.json</code> और <code>Aircrafts.json</code>",
+    hero_copy_file: "यह पेज एक लॉगबुक फ़ाइल (CSV, TXT, XLSX, ODS, HTML या PDF) पढ़ता है, ज्ञात कॉलम अपने आप पहचानता है, न्यूनतम आवश्यक फ़ील्ड जाँचता है और ऐप द्वारा अपेक्षित तीनों JSON फ़ाइलें बनाता है।",
     choose_csv: "CSV चुनें",
-    choose_file: "CSV या XLSX चुनें",
+    choose_file: "फ़ाइल चुनें",
     download_csv_template: "CSV टेम्पलेट डाउनलोड करें",
     download_xlsx_template: "XLSX टेम्पलेट डाउनलोड करें",
-    hero_how_copy_file: "CSV या XLSX फ़ाइल लोड करें, अपेक्षित लेबल सही कॉलम पर ड्रैग करें, नारंगी या लाल संकेत ठीक करें, फिर तीनों JSON फ़ाइलें डाउनलोड करें।",
+    hero_how_copy_file: "अपनी फ़ाइल लोड करें, अपेक्षित लेबल सही कॉलम पर ड्रैग करें, नारंगी या लाल संकेत ठीक करें, फिर तीनों JSON फ़ाइलें डाउनलोड करें।",
     output_filenames_html: "आउटपुट फ़ाइलों के नाम हमेशा <code>Flights.json</code>, <code>Pilots.json</code> और <code>Aircrafts.json</code> ही रहते हैं।",
     template_hint_html: "CSV टेम्पलेट में आवश्यक हेडर <code>*</code> से शुरू होते हैं। XLSX टेम्पलेट में आवश्यक हेडर बोल्ड होते हैं।",
     default_settings_title: "डिफ़ॉल्ट सेटिंग्स",
@@ -1612,7 +1656,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "एयरपोर्ट कोड JSON में वैसे ही रहते हैं, लेकिन ऐप उड़ानें तभी आयात करेगा जब वे कोड उसके एयरपोर्ट डेटाबेस में पहले से मौजूद हों।",
     result_title: "परिणाम",
     status_no_file: "कोई फ़ाइल लोड नहीं हुई।",
-    summary_rows: "CSV/XLSX पंक्तियाँ",
+    summary_rows: "पढ़ी गई पंक्तियाँ",
     summary_flights: "उड़ानें",
     summary_pilots: "पायलट",
     summary_aircrafts: "विमान",
@@ -1621,9 +1665,9 @@ const TRANSLATIONS = {
     download_flights: "Flights.json डाउनलोड करें",
     download_pilots: "Pilots.json डाउनलोड करें",
     download_aircrafts: "Aircrafts.json डाउनलोड करें",
-    header_overrides_title_file: "CSV/XLSX हेडर संपादक",
-    header_overrides_copy_file: "किसी अपेक्षित लेबल को CSV या XLSX कॉलम पर ड्रैग करके उसका नाम अपने आप बदलें, या उसे मैन्युअली संपादित करें। आप हेडर जोड़ या हटा भी सकते हैं।",
-    header_overrides_placeholder_file: "कॉलम नाम संपादित करने के लिए CSV या XLSX फ़ाइल लोड करें।",
+    header_overrides_title_file: "हेडर संपादक",
+    header_overrides_copy_file: "किसी अपेक्षित लेबल को अपनी फ़ाइल के किसी कॉलम पर ड्रैग करके उसका नाम अपने आप बदलें, या उसे मैन्युअली संपादित करें। आप हेडर जोड़ या हटा भी सकते हैं।",
+    header_overrides_placeholder_file: "कॉलम के नाम संपादित करने के लिए एक फ़ाइल लोड करें।",
     mapping_title: "कॉलम मैपिंग",
     mapping_copy: "लोड की गई CSV में अपने आप पहचाने गए कॉलम।",
     mapping_target_field: "लक्ष्य फ़ील्ड",
@@ -1651,9 +1695,13 @@ const TRANSLATIONS = {
     no_errors: "कोई त्रुटि नहीं।",
     no_warnings: "कोई चेतावनी नहीं।",
     unknown_error_csv: "CSV पढ़ते समय अज्ञात त्रुटि।",
-    csv_empty: "CSV फ़ाइल खाली है।",
+    csv_empty: "फ़ाइल खाली है।",
     xlsx_parse_error: "XLSX फ़ाइल पढ़ी नहीं जा सकी।",
     xlsx_missing_sheet: "इस XLSX फ़ाइल में कोई शीट नहीं मिली।",
+    supported_formats_html: "स्वीकृत फ़ॉर्मैट: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code> और <code>PDF</code>। PDF में तालिका टेक्स्ट में होनी चाहिए (स्कैन नहीं)।",
+    file_parse_error: "यह फ़ाइल पढ़ी नहीं जा सकी।",
+    no_table_found: "इस फ़ाइल में कोई तालिका नहीं मिली।",
+    pdf_no_text: "इस PDF में कोई टेक्स्ट नहीं मिला। यह स्कैन हो सकता है: अपनी लॉगबुक CSV या XLSX में एक्सपोर्ट करें।",
     loaded_file_fallback: "लोड की गई फ़ाइल",
     error_missing_date_column: "तारीख वाला कॉलम नहीं मिला। `date`, `flight_date` या `pilotlog_date` जैसा कुछ जोड़ें।",
     error_missing_registration_column: "रजिस्ट्रेशन कॉलम नहीं मिला। `registration`, `tail` या `ac_reg` जैसा कुछ जोड़ें।",
@@ -1710,19 +1758,19 @@ const TRANSLATIONS = {
     template_sample_remark: "उदाहरण उड़ान"
   },
   zh: {
-    page_title: "AeroLog CSV 转换器",
-    page_title_file: "AeroLog CSV/XLSX 转换器",
-    eyebrow: "AeroLog 导入工具",
+    page_title: "AnaLog CSV 转换器",
+    page_title_file: "AnaLog 导入转换器",
+    eyebrow: "AnaLog 导入工具",
     language_label: "语言",
     hero_title_html: "CSV 转为 <code>Flights.json</code>、<code>Pilots.json</code> 和 <code>Aircrafts.json</code>",
     hero_copy: "此页面可读取单个 CSV 文件，自动识别已知列，校验最少必填字段，并生成应用所需的三个 JSON 文件。",
-    hero_title_file_html: "CSV/XLSX 转为 <code>Flights.json</code>、<code>Pilots.json</code> 和 <code>Aircrafts.json</code>",
-    hero_copy_file: "此页面可读取单个 CSV 或 XLSX 文件，自动识别已知列，校验最少必填字段，并生成应用所需的三个 JSON 文件。",
+    hero_title_file_html: "将你的飞行记录本转换为 <code>Flights.json</code>、<code>Pilots.json</code> 和 <code>Aircrafts.json</code>",
+    hero_copy_file: "此页面读取一个飞行记录本文件（CSV、TXT、XLSX、ODS、HTML 或 PDF），自动识别已知列，校验最低必填字段，并生成应用所需的三个 JSON 文件。",
     choose_csv: "选择 CSV",
-    choose_file: "选择 CSV 或 XLSX",
+    choose_file: "选择文件",
     download_csv_template: "下载 CSV 模板",
     download_xlsx_template: "下载 XLSX 模板",
-    hero_how_copy_file: "加载 CSV 或 XLSX 文件，将预期标签拖到正确的列上，修复橙色或红色提示，然后下载三个 JSON 文件。",
+    hero_how_copy_file: "加载你的文件，将预期标签拖到正确的列上，修复橙色或红色提示，然后下载三个 JSON 文件。",
     output_filenames_html: "输出文件名始终为 <code>Flights.json</code>、<code>Pilots.json</code> 和 <code>Aircrafts.json</code>。",
     template_hint_html: "在 CSV 模板中，必填表头以 <code>*</code> 开头。在 XLSX 模板中，必填表头会以粗体显示。",
     default_settings_title: "默认设置",
@@ -1743,7 +1791,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "机场代码会原样保留在 JSON 中，但只有当这些代码已存在于应用的机场数据库中时，应用才会导入这些航班。",
     result_title: "结果",
     status_no_file: "尚未加载文件。",
-    summary_rows: "CSV/XLSX 行数",
+    summary_rows: "已读取行数",
     summary_flights: "航班",
     summary_pilots: "飞行员",
     summary_aircrafts: "飞机",
@@ -1752,9 +1800,9 @@ const TRANSLATIONS = {
     download_flights: "下载 Flights.json",
     download_pilots: "下载 Pilots.json",
     download_aircrafts: "下载 Aircrafts.json",
-    header_overrides_title_file: "CSV/XLSX 表头编辑器",
-    header_overrides_copy_file: "将预期标签拖到 CSV 或 XLSX 列上即可自动重命名，也可以手动修改。你也可以添加或删除表头。",
-    header_overrides_placeholder_file: "加载 CSV 或 XLSX 文件以编辑列名。",
+    header_overrides_title_file: "表头编辑器",
+    header_overrides_copy_file: "将预期标签拖到文件中的某一列上即可自动重命名，也可以手动修改。你也可以添加或删除表头。",
+    header_overrides_placeholder_file: "加载文件后即可编辑列名。",
     mapping_title: "列映射",
     mapping_copy: "已加载 CSV 中自动识别出的列。",
     mapping_target_field: "目标字段",
@@ -1782,9 +1830,13 @@ const TRANSLATIONS = {
     no_errors: "无错误。",
     no_warnings: "无警告。",
     unknown_error_csv: "读取 CSV 时发生未知错误。",
-    csv_empty: "CSV 文件为空。",
+    csv_empty: "文件为空。",
     xlsx_parse_error: "无法读取 XLSX 文件。",
     xlsx_missing_sheet: "此 XLSX 文件中未找到任何工作表。",
+    supported_formats_html: "支持的格式：<code>CSV</code>、<code>TSV</code>、<code>TXT</code>、<code>XLSX</code>、<code>ODS</code>、<code>HTML</code> 和 <code>PDF</code>。PDF 中的表格必须是文本（不能是扫描件）。",
+    file_parse_error: "无法读取此文件。",
+    no_table_found: "此文件中未找到表格。",
+    pdf_no_text: "此 PDF 中未找到文本，可能是扫描件：请改为将飞行记录本导出为 CSV 或 XLSX。",
     loaded_file_fallback: "已加载文件",
     error_missing_date_column: "未找到日期列。请添加如 `date`、`flight_date` 或 `pilotlog_date` 这样的列名。",
     error_missing_registration_column: "未找到注册号列。请添加如 `registration`、`tail` 或 `ac_reg` 这样的列名。",
@@ -1841,19 +1893,19 @@ const TRANSLATIONS = {
     template_sample_remark: "示例飞行"
   },
   ja: {
-    page_title: "AeroLog CSV コンバーター",
-    page_title_file: "AeroLog CSV/XLSX コンバーター",
-    eyebrow: "AeroLog インポートツール",
+    page_title: "AnaLog CSV コンバーター",
+    page_title_file: "AnaLog インポートコンバーター",
+    eyebrow: "AnaLog インポートツール",
     language_label: "言語",
     hero_title_html: "CSV から <code>Flights.json</code>、<code>Pilots.json</code>、<code>Aircrafts.json</code> を生成",
     hero_copy: "このページは 1 つの CSV ファイルを読み込み、既知の列を自動検出し、最低限必要な項目を検証して、アプリが必要とする 3 つの JSON ファイルを生成します。",
-    hero_title_file_html: "CSV/XLSX から <code>Flights.json</code>、<code>Pilots.json</code>、<code>Aircrafts.json</code> を生成",
-    hero_copy_file: "このページは 1 つの CSV または XLSX ファイルを読み込み、既知の列を自動検出し、最低限必要な項目を検証して、アプリが必要とする 3 つの JSON ファイルを生成します。",
+    hero_title_file_html: "ログブックから <code>Flights.json</code>、<code>Pilots.json</code>、<code>Aircrafts.json</code> を生成",
+    hero_copy_file: "このページはログブックファイル（CSV、TXT、XLSX、ODS、HTML、PDF）を 1 つ読み込み、既知の列を自動検出し、最低限必要な項目を検証して、アプリが必要とする 3 つの JSON ファイルを生成します。",
     choose_csv: "CSV を選択",
-    choose_file: "CSV または XLSX を選択",
+    choose_file: "ファイルを選択",
     download_csv_template: "CSV テンプレートをダウンロード",
     download_xlsx_template: "XLSX テンプレートをダウンロード",
-    hero_how_copy_file: "CSV または XLSX ファイルを読み込み、想定ラベルを正しい列へドラッグし、オレンジ色や赤色の警告を修正してから、3 つの JSON ファイルをダウンロードしてください。",
+    hero_how_copy_file: "ファイルを読み込み、想定ラベルを正しい列へドラッグし、オレンジ色や赤色の警告を修正してから、3 つの JSON ファイルをダウンロードします。",
     output_filenames_html: "出力ファイル名は常に <code>Flights.json</code>、<code>Pilots.json</code>、<code>Aircrafts.json</code> です。",
     template_hint_html: "CSV テンプレートでは必須ヘッダーは <code>*</code> で始まります。XLSX テンプレートでは必須ヘッダーが太字になります。",
     default_settings_title: "デフォルト設定",
@@ -1874,7 +1926,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "空港コードは JSON 内でそのまま保持されますが、アプリがフライトを取り込むのは、そのコードが空港データベースに既に存在する場合のみです。",
     result_title: "結果",
     status_no_file: "ファイルが読み込まれていません。",
-    summary_rows: "CSV/XLSX 行数",
+    summary_rows: "読み込んだ行数",
     summary_flights: "フライト",
     summary_pilots: "操縦士",
     summary_aircrafts: "機体",
@@ -1883,9 +1935,9 @@ const TRANSLATIONS = {
     download_flights: "Flights.json をダウンロード",
     download_pilots: "Pilots.json をダウンロード",
     download_aircrafts: "Aircrafts.json をダウンロード",
-    header_overrides_title_file: "CSV/XLSX ヘッダーエディター",
-    header_overrides_copy_file: "想定ラベルを CSV または XLSX の列へドラッグすると自動で名前を変更できます。手動で編集することもでき、ヘッダーの追加や削除も可能です。",
-    header_overrides_placeholder_file: "列名を編集するには CSV または XLSX ファイルを読み込んでください。",
+    header_overrides_title_file: "ヘッダーエディター",
+    header_overrides_copy_file: "想定ラベルをファイルの列へドラッグすると自動で名前を変更できます。手動で編集することもでき、ヘッダーの追加や削除も可能です。",
+    header_overrides_placeholder_file: "列名を編集するにはファイルを読み込んでください。",
     mapping_title: "列マッピング",
     mapping_copy: "読み込まれた CSV で自動認識された列です。",
     mapping_target_field: "対象フィールド",
@@ -1913,9 +1965,13 @@ const TRANSLATIONS = {
     no_errors: "エラーはありません。",
     no_warnings: "警告はありません。",
     unknown_error_csv: "CSV の読み込み中に不明なエラーが発生しました。",
-    csv_empty: "CSV ファイルが空です。",
+    csv_empty: "ファイルが空です。",
     xlsx_parse_error: "XLSX ファイルを読み込めませんでした。",
     xlsx_missing_sheet: "この XLSX ファイルにはワークシートが見つかりませんでした。",
+    supported_formats_html: "対応形式：<code>CSV</code>、<code>TSV</code>、<code>TXT</code>、<code>XLSX</code>、<code>ODS</code>、<code>HTML</code>、<code>PDF</code>。PDF の表はテキストである必要があります（スキャン不可）。",
+    file_parse_error: "このファイルを読み込めません。",
+    no_table_found: "このファイルに表が見つかりません。",
+    pdf_no_text: "この PDF にテキストが見つかりません。スキャンの可能性があります。ログブックを CSV または XLSX で書き出してください。",
     loaded_file_fallback: "読み込まれたファイル",
     error_missing_date_column: "日付列が見つかりません。`date`、`flight_date`、`pilotlog_date` などを追加してください。",
     error_missing_registration_column: "登録記号列が見つかりません。`registration`、`tail`、`ac_reg` などを追加してください。",
@@ -1972,19 +2028,19 @@ const TRANSLATIONS = {
     template_sample_remark: "サンプルフライト"
   },
   ko: {
-    page_title: "AeroLog CSV 변환기",
-    page_title_file: "AeroLog CSV/XLSX 변환기",
-    eyebrow: "AeroLog 가져오기 도구",
+    page_title: "AnaLog CSV 변환기",
+    page_title_file: "AnaLog 가져오기 변환기",
+    eyebrow: "AnaLog 가져오기 도구",
     language_label: "언어",
     hero_title_html: "CSV를 <code>Flights.json</code>, <code>Pilots.json</code>, <code>Aircrafts.json</code>로 변환",
     hero_copy: "이 페이지는 하나의 CSV 파일을 읽고, 알려진 열을 자동으로 인식하며, 최소 필수 항목을 검증한 뒤 앱에서 기대하는 세 개의 JSON 파일을 생성합니다.",
-    hero_title_file_html: "CSV/XLSX를 <code>Flights.json</code>, <code>Pilots.json</code>, <code>Aircrafts.json</code>로 변환",
-    hero_copy_file: "이 페이지는 하나의 CSV 또는 XLSX 파일을 읽고, 알려진 열을 자동으로 인식하며, 최소 필수 항목을 검증한 뒤 앱에서 기대하는 세 개의 JSON 파일을 생성합니다.",
+    hero_title_file_html: "비행 기록부를 <code>Flights.json</code>, <code>Pilots.json</code>, <code>Aircrafts.json</code>으로 변환",
+    hero_copy_file: "이 페이지는 비행 기록부 파일(CSV, TXT, XLSX, ODS, HTML 또는 PDF) 하나를 읽어 알려진 열을 자동으로 감지하고, 최소 필수 항목을 검증한 뒤, 앱이 기대하는 세 개의 JSON 파일을 생성합니다.",
     choose_csv: "CSV 선택",
-    choose_file: "CSV 또는 XLSX 선택",
+    choose_file: "파일 선택",
     download_csv_template: "CSV 템플릿 다운로드",
     download_xlsx_template: "XLSX 템플릿 다운로드",
-    hero_how_copy_file: "CSV 또는 XLSX 파일을 불러오고, 예상 라벨을 올바른 열로 드래그한 뒤, 주황색 또는 빨간색 신호를 수정하고, 마지막으로 세 개의 JSON 파일을 다운로드하세요.",
+    hero_how_copy_file: "파일을 불러오고, 예상 라벨을 올바른 열로 드래그한 뒤, 주황색 또는 빨간색 신호를 수정하고, 마지막으로 세 개의 JSON 파일을 다운로드하세요.",
     output_filenames_html: "출력 파일 이름은 항상 <code>Flights.json</code>, <code>Pilots.json</code>, <code>Aircrafts.json</code>입니다.",
     template_hint_html: "CSV 템플릿에서는 필수 헤더가 <code>*</code>로 시작합니다. XLSX 템플릿에서는 필수 헤더가 굵게 표시됩니다.",
     default_settings_title: "기본 설정",
@@ -2005,7 +2061,7 @@ const TRANSLATIONS = {
     airport_codes_helper: "공항 코드는 JSON에 그대로 유지되지만, 앱은 해당 코드가 공항 데이터베이스에 이미 존재하는 경우에만 비행을 가져옵니다.",
     result_title: "결과",
     status_no_file: "불러온 파일이 없습니다.",
-    summary_rows: "CSV/XLSX 행",
+    summary_rows: "읽은 행",
     summary_flights: "비행",
     summary_pilots: "조종사",
     summary_aircrafts: "항공기",
@@ -2014,9 +2070,9 @@ const TRANSLATIONS = {
     download_flights: "Flights.json 다운로드",
     download_pilots: "Pilots.json 다운로드",
     download_aircrafts: "Aircrafts.json 다운로드",
-    header_overrides_title_file: "CSV/XLSX 헤더 편집기",
-    header_overrides_copy_file: "예상 라벨을 CSV 또는 XLSX 열로 드래그하면 자동으로 이름을 바꿀 수 있고, 직접 수정할 수도 있습니다. 헤더를 추가하거나 삭제할 수도 있습니다.",
-    header_overrides_placeholder_file: "열 이름을 수정하려면 CSV 또는 XLSX 파일을 불러오세요.",
+    header_overrides_title_file: "헤더 편집기",
+    header_overrides_copy_file: "예상 라벨을 파일의 열로 드래그하면 자동으로 이름을 바꿀 수 있고, 직접 수정할 수도 있습니다. 헤더를 추가하거나 삭제할 수도 있습니다.",
+    header_overrides_placeholder_file: "열 이름을 편집하려면 파일을 불러오세요.",
     mapping_title: "열 매핑",
     mapping_copy: "불러온 CSV에서 자동으로 인식된 열입니다.",
     mapping_target_field: "대상 필드",
@@ -2044,9 +2100,13 @@ const TRANSLATIONS = {
     no_errors: "오류 없음.",
     no_warnings: "경고 없음.",
     unknown_error_csv: "CSV를 읽는 중 알 수 없는 오류가 발생했습니다.",
-    csv_empty: "CSV 파일이 비어 있습니다.",
+    csv_empty: "파일이 비어 있습니다.",
     xlsx_parse_error: "XLSX 파일을 읽을 수 없습니다.",
     xlsx_missing_sheet: "이 XLSX 파일에서 워크시트를 찾을 수 없습니다.",
+    supported_formats_html: "지원 형식: <code>CSV</code>, <code>TSV</code>, <code>TXT</code>, <code>XLSX</code>, <code>ODS</code>, <code>HTML</code>, <code>PDF</code>. PDF의 표는 텍스트여야 합니다(스캔본 불가).",
+    file_parse_error: "이 파일을 읽을 수 없습니다.",
+    no_table_found: "이 파일에서 표를 찾을 수 없습니다.",
+    pdf_no_text: "이 PDF에서 텍스트를 찾을 수 없습니다. 스캔본일 수 있으니 비행 기록부를 CSV 또는 XLSX로 내보내세요.",
     loaded_file_fallback: "불러온 파일",
     error_missing_date_column: "날짜 열을 찾을 수 없습니다. `date`, `flight_date`, `pilotlog_date` 같은 이름을 추가하세요.",
     error_missing_registration_column: "등록기호 열을 찾을 수 없습니다. `registration`, `tail`, `ac_reg` 같은 이름을 추가하세요.",
@@ -3148,18 +3208,393 @@ async function handleFileSelection(event) {
   }
 }
 
+// Every import format is turned into CSV text, then goes through the same
+// parseCSV / header editor / conversion pipeline.
 async function readImportFile(file) {
-  if (isXlsxFile(file)) {
-    const arrayBuffer = await file.arrayBuffer();
-    return convertXlsxArrayBufferToCsv(arrayBuffer);
-  }
+  const format = detectImportFormat(file);
+  const arrayBuffer = await file.arrayBuffer();
 
-  return file.text();
+  switch (format) {
+    case "xlsx":
+      return convertXlsxArrayBufferToCsv(arrayBuffer);
+    case "ods":
+      return convertOdsArrayBufferToCsv(arrayBuffer);
+    case "pdf":
+      return convertPdfArrayBufferToCsv(arrayBuffer);
+    case "html":
+      return convertHtmlToCsv(decodeTextBuffer(arrayBuffer));
+    default:
+      return convertPlainTextToCsv(decodeTextBuffer(arrayBuffer));
+  }
 }
 
-function isXlsxFile(file) {
+function detectImportFormat(file) {
   const name = String(file?.name || "").toLowerCase();
-  return name.endsWith(".xlsx");
+  const extension = name.includes(".") ? name.split(".").pop() : "";
+  const mimeType = String(file?.type || "").toLowerCase();
+
+  if (extension === "xlsx") {
+    return "xlsx";
+  }
+  if (extension === "ods") {
+    return "ods";
+  }
+  if (extension === "pdf" || mimeType === "application/pdf") {
+    return "pdf";
+  }
+  if (["html", "htm", "xhtml"].includes(extension) || mimeType === "text/html") {
+    return "html";
+  }
+  // .csv, .tsv, .txt and anything else readable as text.
+  return "text";
+}
+
+// UTF-8 first (with or without BOM), UTF-16 when a BOM says so, otherwise
+// Windows-1252, the usual encoding of exports from older Windows tools.
+function decodeTextBuffer(arrayBuffer) {
+  const bytes = new Uint8Array(arrayBuffer);
+  if (bytes[0] === 0xff && bytes[1] === 0xfe) {
+    return new TextDecoder("utf-16le").decode(bytes);
+  }
+  if (bytes[0] === 0xfe && bytes[1] === 0xff) {
+    return new TextDecoder("utf-16be").decode(bytes);
+  }
+  try {
+    return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  } catch {
+    return new TextDecoder("windows-1252").decode(bytes);
+  }
+}
+
+// Delimited text (comma, semicolon, tab, pipe) is returned as is. Text whose
+// header line has no delimiter but is aligned with spaces (report-style .txt
+// exports) is cut into columns first.
+function convertPlainTextToCsv(text) {
+  const lines = text.replace(/^﻿/, "").replace(/\r\n?/g, "\n").split("\n");
+  const headerLine = lines.find((line) => line.trim() !== "");
+  if (!headerLine) {
+    throw new Error(t("csv_empty"));
+  }
+
+  const headerCounts = countDelimitersOutsideQuotes(headerLine, [",", ";", "\t", "|"]);
+  const hasDelimiter = Object.values(headerCounts).some((count) => count > 0);
+  if (hasDelimiter || !/\S\s{2,}\S/.test(headerLine)) {
+    return text;
+  }
+
+  return matrixToCsv(splitSpaceAlignedLines(lines));
+}
+
+// Header labels are separated by two spaces or more ("Pilot 1" stays one
+// label). Between two labels, the column break is the rightmost position that
+// is blank on every line, so a value may run up to one space from the next
+// column ("26 Oct 2026 CS-CHQ").
+function splitSpaceAlignedLines(lines) {
+  const contentLines = lines.map((line) => line.replace(/\t/g, "    ")).filter((line) => line.trim() !== "");
+  const [headerLine] = contentLines;
+  const labels = Array.from(headerLine.matchAll(/\S+(?: \S+)*/g)).map((match) => ({
+    start: match.index,
+    end: match.index + match[0].length
+  }));
+
+  const isBlank = (position) => contentLines.every((line) => position >= line.length || line[position] === " ");
+  const breaks = labels.slice(1).map((label, index) => {
+    for (let position = label.start - 1; position >= labels[index].end; position -= 1) {
+      if (isBlank(position)) {
+        return position;
+      }
+    }
+    return label.start;
+  });
+
+  const bounds = [0, ...breaks, Infinity];
+  return contentLines.map((line) => labels.map((_, index) => line.slice(bounds[index], bounds[index + 1]).trim()));
+}
+
+function convertHtmlToCsv(htmlText) {
+  // DOMParser documents are inert: no script runs and nothing is fetched.
+  const documentNode = new DOMParser().parseFromString(htmlText, "text/html");
+  const tables = Array.from(documentNode.querySelectorAll("table"));
+  if (!tables.length) {
+    throw new Error(t("no_table_found"));
+  }
+
+  documentNode.querySelectorAll("br").forEach((lineBreak) => lineBreak.replaceWith(" "));
+  const readTable = (table) => Array.from(table.rows).map((row) => (
+    Array.from(row.cells).flatMap((cell) => {
+      const value = (cell.textContent || "").replace(/\s+/g, " ").trim();
+      const span = Math.max(1, Number.parseInt(cell.getAttribute("colspan") || "1", 10) || 1);
+      return [value, ...Array(span - 1).fill("")];
+    })
+  ));
+
+  // The logbook is the biggest table of the page.
+  const matrices = tables.map(readTable).map(trimEmptyWorksheetRows);
+  const best = matrices.reduce((current, matrix) => (
+    tableCellCount(matrix) > tableCellCount(current) ? matrix : current
+  ), []);
+
+  const rows = best.filter((row) => row.some((value) => textOrNull(value)));
+  if (!rows.length) {
+    throw new Error(t("no_table_found"));
+  }
+
+  return matrixToCsv(rows);
+}
+
+function tableCellCount(matrix) {
+  return matrix.reduce((total, row) => total + row.filter((value) => textOrNull(value)).length, 0);
+}
+
+async function convertOdsArrayBufferToCsv(arrayBuffer) {
+  if (!window.JSZip) {
+    throw new Error(t("file_parse_error"));
+  }
+
+  try {
+    const zip = await window.JSZip.loadAsync(arrayBuffer);
+    const contentEntry = zip.file("content.xml");
+    if (!contentEntry) {
+      throw new Error(t("file_parse_error"));
+    }
+
+    const contentXml = parseXml(await contentEntry.async("text"));
+    const table = contentXml.getElementsByTagName("table:table")[0];
+    if (!table) {
+      throw new Error(t("xlsx_missing_sheet"));
+    }
+
+    const rows = [];
+    Array.from(table.getElementsByTagName("table:table-row")).forEach((rowNode) => {
+      const row = [];
+      Array.from(rowNode.children).forEach((cellNode) => {
+        if (cellNode.tagName !== "table:table-cell" && cellNode.tagName !== "table:covered-table-cell") {
+          return;
+        }
+        const value = readOdsCellValue(cellNode);
+        const repeat = Number.parseInt(cellNode.getAttribute("table:number-columns-repeated") || "1", 10) || 1;
+        // Sheets pad rows with thousands of repeated empty cells.
+        const count = value ? Math.min(repeat, 1000) : Math.min(repeat, 256);
+        for (let index = 0; index < count; index += 1) {
+          row.push(value);
+        }
+      });
+      const rowRepeat = Number.parseInt(rowNode.getAttribute("table:number-rows-repeated") || "1", 10) || 1;
+      const isEmpty = !row.some((value) => textOrNull(value));
+      const rowCount = isEmpty ? 1 : Math.min(rowRepeat, 1000);
+      for (let index = 0; index < rowCount; index += 1) {
+        rows.push(row);
+      }
+    });
+
+    const normalizedRows = trimEmptyWorksheetRows(rows).filter((row) => row.some((value) => textOrNull(value)));
+    if (!normalizedRows.length) {
+      throw new Error(t("csv_empty"));
+    }
+
+    return matrixToCsv(normalizedRows);
+  } catch (error) {
+    if (error instanceof Error && [t("xlsx_missing_sheet"), t("csv_empty")].includes(error.message)) {
+      throw error;
+    }
+    throw new Error(t("file_parse_error"));
+  }
+}
+
+// Same output as the XLSX reader: YYYY-MM-DD, HH:mm:ss, YYYY-MM-DD HH:mm:ss.
+function readOdsCellValue(cellNode) {
+  const valueType = cellNode.getAttribute("office:value-type");
+
+  if (valueType === "date") {
+    const dateValue = cellNode.getAttribute("office:date-value") || "";
+    const match = dateValue.match(/^(\d{4}-\d{2}-\d{2})(?:T(\d{2}:\d{2}:\d{2}))?/);
+    if (match) {
+      return match[2] && match[2] !== "00:00:00" ? `${match[1]} ${match[2]}` : match[1];
+    }
+  }
+
+  if (valueType === "time") {
+    const match = String(cellNode.getAttribute("office:time-value") || "").match(/^PT(\d+)H(\d+)M(\d+)(?:\.\d+)?S$/);
+    if (match) {
+      return [match[1], match[2], match[3]].map((part) => part.padStart(2, "0")).join(":");
+    }
+  }
+
+  if (["float", "percentage", "currency"].includes(valueType)) {
+    const numericValue = cellNode.getAttribute("office:value");
+    if (numericValue !== null) {
+      return numericValue;
+    }
+  }
+
+  if (valueType === "boolean") {
+    return cellNode.getAttribute("office:boolean-value") === "true" ? "TRUE" : "FALSE";
+  }
+
+  return Array.from(cellNode.getElementsByTagName("text:p"))
+    .map((paragraph) => paragraph.textContent || "")
+    .join(" ")
+    .trim();
+}
+
+// pdf.js is only loaded when a PDF is chosen.
+const PDFJS_MODULE_URL = "./vendor/pdfjs/pdf.min.mjs";
+const PDFJS_WORKER_URL = "./vendor/pdfjs/pdf.worker.min.mjs";
+let pdfjsPromise = null;
+
+function loadPdfJs() {
+  if (!pdfjsPromise) {
+    const moduleUrl = new URL(PDFJS_MODULE_URL, document.baseURI).href;
+    pdfjsPromise = import(moduleUrl).then((pdfjs) => {
+      pdfjs.GlobalWorkerOptions.workerSrc = new URL(PDFJS_WORKER_URL, document.baseURI).href;
+      return pdfjs;
+    });
+    pdfjsPromise.catch(() => {
+      pdfjsPromise = null;
+    });
+  }
+  return pdfjsPromise;
+}
+
+async function convertPdfArrayBufferToCsv(arrayBuffer) {
+  let lines;
+  try {
+    const pdfjs = await loadPdfJs();
+    const pdf = await pdfjs.getDocument({ data: new Uint8Array(arrayBuffer), isEvalSupported: false }).promise;
+    lines = [];
+    for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
+      const page = await pdf.getPage(pageNumber);
+      const content = await page.getTextContent();
+      lines.push(...groupPdfItemsIntoLines(content.items, pageNumber));
+    }
+  } catch {
+    throw new Error(t("file_parse_error"));
+  }
+
+  if (!lines.length) {
+    throw new Error(t("pdf_no_text"));
+  }
+
+  return matrixToCsv(buildPdfTable(lines));
+}
+
+// Text items → lines (same baseline) → cells (items close enough to belong to
+// the same value).
+function groupPdfItemsIntoLines(items, pageNumber) {
+  const textItems = items
+    .filter((item) => typeof item.str === "string" && item.str.trim() !== "")
+    .map((item) => {
+      const [a, b, c, d, x, y] = item.transform;
+      const fontSize = Math.hypot(c, d) || Math.hypot(a, b) || 10;
+      return { text: item.str, x, y, width: item.width || 0, fontSize };
+    })
+    .sort((left, right) => (right.y - left.y) || (left.x - right.x));
+
+  const lines = [];
+  textItems.forEach((item) => {
+    const line = lines[lines.length - 1];
+    if (line && Math.abs(line.y - item.y) <= Math.min(line.fontSize, item.fontSize) * 0.5) {
+      line.items.push(item);
+    } else {
+      lines.push({ page: pageNumber, y: item.y, fontSize: item.fontSize, items: [item] });
+    }
+  });
+
+  return lines.map((line) => {
+    const sorted = line.items.sort((left, right) => left.x - right.x);
+    const cells = [];
+    sorted.forEach((item) => {
+      const cell = cells[cells.length - 1];
+      const gap = cell ? item.x - cell.end : Infinity;
+      // A word space is ~0.3 em (0.6 em in monospace); a column gap is wider.
+      if (cell && gap < item.fontSize * 0.7) {
+        const joiner = gap > item.fontSize * 0.1 && !cell.text.endsWith(" ") && !item.text.startsWith(" ") ? " " : "";
+        cell.text += joiner + item.text;
+        cell.end = Math.max(cell.end, item.x + item.width);
+      } else {
+        cells.push({ text: item.text, start: item.x, end: item.x + item.width });
+      }
+    });
+    cells.forEach((cell) => {
+      cell.text = cell.text.replace(/\s+/g, " ").trim();
+    });
+    return { page: line.page, cells };
+  });
+}
+
+// The header is the line with the most labels (recognized labels count
+// double); its cells define the columns. Every later line with enough cells
+// becomes a row; repeated headers, titles, page numbers and totals with too
+// few cells are skipped.
+function buildPdfTable(lines) {
+  const scoreHeader = (line) => line.cells.reduce((score, cell) => {
+    if (!/\p{L}/u.test(cell.text) || /^\d[\d\s:.,/-]*$/.test(cell.text)) {
+      return score;
+    }
+    return score + (findMatchingFieldDescriptor(cell.text) ? 2 : 1);
+  }, 0);
+
+  const firstPage = lines.filter((line) => line.page === lines[0].page);
+  const headerLine = firstPage.slice(0, 60).reduce((best, line) => (
+    !best || scoreHeader(line) > scoreHeader(best) ? line : best
+  ), null);
+
+  if (!headerLine || headerLine.cells.length < 2) {
+    throw new Error(t("no_table_found"));
+  }
+
+  const headers = headerLine.cells.map((cell) => cell.text);
+  const centers = headerLine.cells.map((cell) => (cell.start + cell.end) / 2);
+  const boundaries = centers.slice(1).map((center, index) => (centers[index] + center) / 2);
+  const headerKey = headers.join("\u0000");
+  const minimumCells = Math.max(2, Math.ceil(headers.length * 0.3));
+
+  // Some PDFs draw several columns as one text run ("26 Oct 2026 CS-CHQ"):
+  // cut it at the space closest to each column boundary it crosses.
+  const splitAcrossColumns = (cell) => {
+    const crossed = boundaries.filter((boundary) => boundary > cell.start && boundary < cell.end);
+    const spaces = Array.from(cell.text.matchAll(/ /g), (match) => match.index);
+    if (!crossed.length || !spaces.length) {
+      return [cell];
+    }
+    const charWidth = (cell.end - cell.start) / cell.text.length;
+    const cuts = [];
+    crossed.forEach((boundary) => {
+      const target = (boundary - cell.start) / charWidth;
+      const nearest = spaces
+        .filter((index) => !cuts.includes(index))
+        .sort((left, right) => Math.abs(left - target) - Math.abs(right - target))[0];
+      if (nearest !== undefined) {
+        cuts.push(nearest);
+      }
+    });
+    cuts.sort((left, right) => left - right);
+    return [0, ...cuts.map((index) => index + 1)].map((from, index) => {
+      const to = index < cuts.length ? cuts[index] : cell.text.length;
+      return {
+        text: cell.text.slice(from, to).trim(),
+        start: cell.start + from * charWidth,
+        end: cell.start + to * charWidth
+      };
+    }).filter((piece) => piece.text);
+  };
+
+  const rows = [];
+  lines.slice(lines.indexOf(headerLine) + 1).forEach((line) => {
+    if (line.cells.length < minimumCells || line.cells.map((cell) => cell.text).join("\u0000") === headerKey) {
+      return;
+    }
+    const row = headers.map(() => "");
+    line.cells.flatMap(splitAcrossColumns).forEach((cell) => {
+      const center = (cell.start + cell.end) / 2;
+      const column = boundaries.findIndex((boundary) => center < boundary);
+      const index = column === -1 ? headers.length - 1 : column;
+      row[index] = row[index] ? `${row[index]} ${cell.text}` : cell.text;
+    });
+    rows.push(row);
+  });
+
+  return [headers, ...rows];
 }
 
 async function convertXlsxArrayBufferToCsv(arrayBuffer) {
@@ -5444,7 +5879,7 @@ function downloadCsvTemplate() {
   const url = URL.createObjectURL(blob);
   const anchor = document.createElement("a");
   anchor.href = url;
-  anchor.download = "aerolog-import-template.csv";
+  anchor.download = "analog-import-template.csv";
   document.body.appendChild(anchor);
   anchor.click();
   anchor.remove();
@@ -5462,7 +5897,7 @@ async function downloadXlsxTemplate() {
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement("a");
     anchor.href = url;
-    anchor.download = "aerolog-import-template.xlsx";
+    anchor.download = "analog-import-template.xlsx";
     document.body.appendChild(anchor);
     anchor.click();
     anchor.remove();

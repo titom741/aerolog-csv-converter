@@ -21,11 +21,13 @@ Files to publish:
 - `index.html`
 - `styles.css`
 - `app.js`
+- `assets/` (XLSX template, ANA fonts and their licences)
+- `vendor/` (JSZip for XLSX/ODS, pdf.js for PDF)
 
 ## Quick setup
 
 1. Create a new **public** repository on GitHub.
-2. Copy the three files above into the repository root.
+2. Copy the files and folders above into the repository root.
 3. Commit and push to the `main` branch.
 4. In GitHub, open `Settings` > `Pages`.
 5. In **Build and deployment**, choose:
