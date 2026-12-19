@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#160F28">
   <title>AnaLog Import Converter</title>
   <link rel="preload" href="./assets/fonts/Mukta-Regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./styles.css?v=20261121a">
+  <link rel="stylesheet" href="./styles.css?v=20261219a">
 </head>
 <body>
   <header class="app-bar">
@@ -44,7 +44,7 @@
         </article>
         <article class="card hero-brief-card">
           <h2 data-i18n="hero_how_title">How to use it</h2>
-          <p data-i18n="hero_how_copy_file">Load your logbook file, drag the expected labels onto the right columns, fix orange or red signals, then download the three JSON files.</p>
+          <p data-i18n="hero_how_copy_file">Load your logbook file, assign the expected labels to the right columns, fix orange or red signals, then download the three JSON files.</p>
         </article>
         <article class="card hero-brief-card">
           <h2 data-i18n="hero_minimums_title">Minimum fields</h2>
@@ -160,7 +160,7 @@
     <section class="section">
       <div class="section-heading">
         <h2 data-i18n="header_overrides_title_file">Column header editor</h2>
-        <p data-i18n-html="header_overrides_copy_file">Drag an expected label onto a column of your file to rename it automatically, or edit it manually. You can also add or remove headers.</p>
+        <p data-i18n-html="header_overrides_copy_file">Assign an expected label to a column in your file to rename it automatically, or edit it manually. You can also add or remove headers.</p>
       </div>
       <div class="card">
         <div class="editor-legend">
@@ -206,7 +206,7 @@
             <div class="table-shell">
               <table>
                 <thead>
-                  <tr>
+                  <tr class="header-placeholder-row">
                     <th data-i18n="header_original_column">Original column</th>
                     <th data-i18n="header_rename_to">Rename to</th>
                     <th data-i18n="header_editor_action">Action</th>
@@ -276,6 +276,6 @@
     <aside id="problem-row-panel" class="problem-row-panel hidden" aria-hidden="true"></aside>
   </main>
   <script src="./vendor/jszip.min.js?v=20260708b"></script>
-  <script src="./app.js?v=20261121c"></script>
+  <script src="./app.js?v=20261219a"></script>
 </body>
 </html>

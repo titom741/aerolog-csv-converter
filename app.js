@@ -35,7 +35,7 @@ const TRANSLATIONS = {
     hero_why_copy: "CSV exports often use labels that do not match the app. This tool helps normalize them before import so the generated JSON stays usable.",
     hero_how_title: "How to use it",
     hero_how_copy: "Load a CSV, drag the expected labels onto the right columns, fix orange or red signals, then download the three JSON files.",
-    hero_how_copy_file: "Load your logbook file, drag the expected labels onto the right columns, fix orange or red signals, then download the three JSON files.",
+    hero_how_copy_file: "Load your logbook file, assign the expected labels to the right columns, fix orange or red signals, then download the three JSON files.",
     hero_minimums_title: "Minimum fields",
     hero_minimums_copy_html: "<strong>Flight</strong>: date, registration, pilot 1, and total aircraft or simulator time.<br><strong>Aircraft</strong>: manufacturer and model.<br><strong>Route</strong>: departure and arrival for non-simulator rows.",
     choose_csv: "Choose a CSV",
@@ -74,7 +74,7 @@ const TRANSLATIONS = {
     header_overrides_title: "CSV header editor",
     header_overrides_title_file: "Column header editor",
     header_overrides_copy: "Drag an expected label onto a column to rename it automatically, or edit it manually. You can also add or remove headers.",
-    header_overrides_copy_file: "Drag an expected label onto a column of your file to rename it automatically, or edit it manually. You can also add or remove headers.",
+    header_overrides_copy_file: "Assign an expected label to a column in your file to rename it automatically, or edit it manually. You can also add or remove headers.",
     header_overrides_add: "Add a header",
     header_overrides_reset: "Reset renaming",
     expected_fields_title: "Recognized labels",
@@ -228,7 +228,7 @@ const TRANSLATIONS = {
     hero_why_copy: "Les exports CSV utilisent souvent des libellés qui ne correspondent pas à ceux de l'app. Cet outil sert à les normaliser avant l'import pour garder des JSON exploitables.",
     hero_how_title: "Comment l'utiliser",
     hero_how_copy: "Chargez un CSV, glissez les étiquettes attendues sur les bonnes colonnes, corrigez les signaux orange ou rouges, puis téléchargez les trois fichiers JSON.",
-    hero_how_copy_file: "Chargez votre fichier, glissez les étiquettes attendues sur les bonnes colonnes, corrigez les signaux orange ou rouges, puis téléchargez les trois fichiers JSON.",
+    hero_how_copy_file: "Chargez votre fichier, associez les étiquettes attendues aux bonnes colonnes, corrigez les signaux orange ou rouges, puis téléchargez les trois fichiers JSON.",
     hero_minimums_title: "Champs minimums",
     hero_minimums_copy_html: "<strong>Vol</strong> : date, immatriculation, pilote 1 et temps total avion ou simulateur.<br><strong>Avion</strong> : constructeur et modèle.<br><strong>Trajet</strong> : départ et arrivée pour les lignes non simulateur.",
     choose_csv: "Choisir un CSV",
@@ -267,7 +267,7 @@ const TRANSLATIONS = {
     header_overrides_title: "Éditeur de headers CSV",
     header_overrides_title_file: "Éditeur de headers",
     header_overrides_copy: "Glissez une étiquette attendue sur une colonne pour la renommer automatiquement, ou modifiez-la manuellement. Vous pouvez aussi ajouter ou supprimer des headers.",
-    header_overrides_copy_file: "Glissez une étiquette attendue sur une colonne de votre fichier pour la renommer automatiquement, ou modifiez-la manuellement. Vous pouvez aussi ajouter ou supprimer des headers.",
+    header_overrides_copy_file: "Associez une étiquette attendue à une colonne de votre fichier pour la renommer automatiquement, ou modifiez-la manuellement. Vous pouvez aussi ajouter ou supprimer des headers.",
     header_overrides_add: "Ajouter un header",
     header_overrides_reset: "Réinitialiser",
     expected_fields_title: "Étiquettes reconnues",
@@ -420,7 +420,7 @@ const TRANSLATIONS = {
     choose_file: "Elegir un archivo",
     download_csv_template: "Descargar plantilla CSV",
     download_xlsx_template: "Descargar plantilla XLSX",
-    hero_how_copy_file: "Carga tu archivo, arrastra las etiquetas esperadas a las columnas correctas, corrige las señales naranjas o rojas y luego descarga los tres archivos JSON.",
+    hero_how_copy_file: "Carga tu archivo, asigna las etiquetas esperadas a las columnas correctas, corrige las señales naranjas o rojas y luego descarga los tres archivos JSON.",
     output_filenames_html: "Los nombres de salida siempre son <code>Flights.json</code>, <code>Pilots.json</code> y <code>Aircrafts.json</code>.",
     template_hint_html: "En la plantilla CSV, los encabezados obligatorios empiezan por <code>*</code>. En la plantilla XLSX, los encabezados obligatorios están en negrita.",
     default_settings_title: "Ajustes predeterminados",
@@ -451,7 +451,7 @@ const TRANSLATIONS = {
     download_pilots: "Descargar Pilots.json",
     download_aircrafts: "Descargar Aircrafts.json",
     header_overrides_title_file: "Editor de encabezados",
-    header_overrides_copy_file: "Arrastra una etiqueta esperada sobre una columna de tu archivo para renombrarla automáticamente, o edítala manualmente. También puedes añadir o eliminar encabezados.",
+    header_overrides_copy_file: "Asigna una etiqueta esperada a una columna de tu archivo para renombrarla automáticamente, o edítala manualmente. También puedes añadir o eliminar encabezados.",
     header_overrides_placeholder_file: "Carga un archivo para editar los nombres de las columnas.",
     mapping_title: "Asignación de columnas",
     mapping_copy: "Columnas reconocidas automáticamente en el CSV cargado.",
@@ -555,7 +555,7 @@ const TRANSLATIONS = {
     choose_file: "Datei auswählen",
     download_csv_template: "CSV-Vorlage herunterladen",
     download_xlsx_template: "XLSX-Vorlage herunterladen",
-    hero_how_copy_file: "Laden Sie Ihre Datei, ziehen Sie die erwarteten Bezeichnungen auf die richtigen Spalten, beheben Sie orange oder rote Hinweise und laden Sie dann die drei JSON-Dateien herunter.",
+    hero_how_copy_file: "Laden Sie Ihre Datei, weisen Sie die erwarteten Bezeichnungen den richtigen Spalten zu, beheben Sie orange oder rote Hinweise und laden Sie dann die drei JSON-Dateien herunter.",
     output_filenames_html: "Die Ausgabedateien heißen immer <code>Flights.json</code>, <code>Pilots.json</code> und <code>Aircrafts.json</code>.",
     template_hint_html: "In der CSV-Vorlage beginnen Pflichtfelder mit <code>*</code>. In der XLSX-Vorlage sind Pflichtfelder fett dargestellt.",
     default_settings_title: "Standardwerte",
@@ -586,7 +586,7 @@ const TRANSLATIONS = {
     download_pilots: "Pilots.json herunterladen",
     download_aircrafts: "Aircrafts.json herunterladen",
     header_overrides_title_file: "Header-Editor",
-    header_overrides_copy_file: "Ziehen Sie eine erwartete Bezeichnung auf eine Spalte Ihrer Datei, um sie automatisch umzubenennen, oder bearbeiten Sie sie manuell. Sie können auch Header hinzufügen oder entfernen.",
+    header_overrides_copy_file: "Weisen Sie einer Spalte Ihrer Datei eine erwartete Bezeichnung zu, um sie automatisch umzubenennen, oder bearbeiten Sie sie manuell. Sie können auch Header hinzufügen oder entfernen.",
     header_overrides_placeholder_file: "Laden Sie eine Datei, um Spaltennamen zu bearbeiten.",
     mapping_title: "Spaltenzuordnung",
     mapping_copy: "Automatisch erkannte Spalten in der geladenen CSV.",
@@ -690,7 +690,7 @@ const TRANSLATIONS = {
     choose_file: "Scegli un file",
     download_csv_template: "Scarica modello CSV",
     download_xlsx_template: "Scarica modello XLSX",
-    hero_how_copy_file: "Carica il tuo file, trascina le etichette previste sulle colonne corrette, correggi i segnali arancioni o rossi e poi scarica i tre file JSON.",
+    hero_how_copy_file: "Carica il tuo file, associa le etichette previste alle colonne corrette, correggi i segnali arancioni o rossi e poi scarica i tre file JSON.",
     output_filenames_html: "I nomi dei file di output sono sempre <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>.",
     template_hint_html: "Nel modello CSV, le intestazioni obbligatorie iniziano con <code>*</code>. Nel modello XLSX, le intestazioni obbligatorie sono in grassetto.",
     default_settings_title: "Impostazioni predefinite",
@@ -721,7 +721,7 @@ const TRANSLATIONS = {
     download_pilots: "Scarica Pilots.json",
     download_aircrafts: "Scarica Aircrafts.json",
     header_overrides_title_file: "Editor header",
-    header_overrides_copy_file: "Trascina un'etichetta prevista su una colonna del tuo file per rinominarla automaticamente, oppure modificala manualmente. Puoi anche aggiungere o rimuovere header.",
+    header_overrides_copy_file: "Associa un'etichetta prevista a una colonna del tuo file per rinominarla automaticamente, oppure modificala manualmente. Puoi anche aggiungere o rimuovere header.",
     header_overrides_placeholder_file: "Carica un file per modificare i nomi delle colonne.",
     mapping_title: "Mappatura colonne",
     mapping_copy: "Colonne riconosciute automaticamente nel CSV caricato.",
@@ -825,7 +825,7 @@ const TRANSLATIONS = {
     choose_file: "Escolher um arquivo",
     download_csv_template: "Baixar modelo CSV",
     download_xlsx_template: "Baixar modelo XLSX",
-    hero_how_copy_file: "Carregue seu arquivo, arraste os rótulos esperados para as colunas corretas, corrija os sinais laranja ou vermelhos e depois baixe os três arquivos JSON.",
+    hero_how_copy_file: "Carregue seu arquivo, associe os rótulos esperados às colunas corretas, corrija os sinais laranja ou vermelhos e depois baixe os três arquivos JSON.",
     output_filenames_html: "Os nomes de saída são sempre <code>Flights.json</code>, <code>Pilots.json</code> e <code>Aircrafts.json</code>.",
     template_hint_html: "No modelo CSV, os cabeçalhos obrigatórios começam com <code>*</code>. No modelo XLSX, os cabeçalhos obrigatórios estão em negrito.",
     default_settings_title: "Configurações padrão",
@@ -856,7 +856,7 @@ const TRANSLATIONS = {
     download_pilots: "Baixar Pilots.json",
     download_aircrafts: "Baixar Aircrafts.json",
     header_overrides_title_file: "Editor de cabeçalhos",
-    header_overrides_copy_file: "Arraste um rótulo esperado para uma coluna do seu arquivo para renomeá-la automaticamente, ou edite manualmente. Você também pode adicionar ou remover cabeçalhos.",
+    header_overrides_copy_file: "Associe um rótulo esperado a uma coluna do seu arquivo para renomeá-la automaticamente, ou edite manualmente. Você também pode adicionar ou remover cabeçalhos.",
     header_overrides_placeholder_file: "Carregue um arquivo para editar os nomes das colunas.",
     mapping_title: "Mapeamento de colunas",
     mapping_copy: "Colunas reconhecidas automaticamente no CSV carregado.",
@@ -960,7 +960,7 @@ const TRANSLATIONS = {
     choose_file: "Kies een bestand",
     download_csv_template: "CSV-sjabloon downloaden",
     download_xlsx_template: "XLSX-sjabloon downloaden",
-    hero_how_copy_file: "Laad je bestand, sleep de verwachte labels naar de juiste kolommen, los oranje of rode signalen op en download daarna de drie JSON-bestanden.",
+    hero_how_copy_file: "Laad je bestand, koppel de verwachte labels aan de juiste kolommen, los oranje of rode signalen op en download daarna de drie JSON-bestanden.",
     output_filenames_html: "De uitvoernamen zijn altijd <code>Flights.json</code>, <code>Pilots.json</code> en <code>Aircrafts.json</code>.",
     template_hint_html: "In het CSV-sjabloon beginnen verplichte kopteksten met <code>*</code>. In het XLSX-sjabloon zijn verplichte kopteksten vetgedrukt.",
     default_settings_title: "Standaardinstellingen",
@@ -991,7 +991,7 @@ const TRANSLATIONS = {
     download_pilots: "Pilots.json downloaden",
     download_aircrafts: "Aircrafts.json downloaden",
     header_overrides_title_file: "Headereditor",
-    header_overrides_copy_file: "Sleep een verwacht label naar een kolom van je bestand om deze automatisch te hernoemen, of wijzig het handmatig. Je kunt ook kopteksten toevoegen of verwijderen.",
+    header_overrides_copy_file: "Koppel een verwacht label aan een kolom van je bestand om deze automatisch te hernoemen, of wijzig het handmatig. Je kunt ook kopteksten toevoegen of verwijderen.",
     header_overrides_placeholder_file: "Laad een bestand om kolomnamen te bewerken.",
     mapping_title: "Kolomkoppeling",
     mapping_copy: "Automatisch herkende kolommen in de geladen CSV.",
@@ -1095,7 +1095,7 @@ const TRANSLATIONS = {
     choose_file: "Wybierz plik",
     download_csv_template: "Pobierz szablon CSV",
     download_xlsx_template: "Pobierz szablon XLSX",
-    hero_how_copy_file: "Wczytaj swój plik, przeciągnij oczekiwane etykiety na właściwe kolumny, popraw pomarańczowe lub czerwone sygnały, a następnie pobierz trzy pliki JSON.",
+    hero_how_copy_file: "Wczytaj swój plik, przypisz oczekiwane etykiety do właściwych kolumn, popraw pomarańczowe lub czerwone sygnały, a następnie pobierz trzy pliki JSON.",
     output_filenames_html: "Nazwy plików wyjściowych to zawsze <code>Flights.json</code>, <code>Pilots.json</code> i <code>Aircrafts.json</code>.",
     template_hint_html: "W szablonie CSV wymagane nagłówki zaczynają się od <code>*</code>. W szablonie XLSX wymagane nagłówki są pogrubione.",
     default_settings_title: "Ustawienia domyślne",
@@ -1126,7 +1126,7 @@ const TRANSLATIONS = {
     download_pilots: "Pobierz Pilots.json",
     download_aircrafts: "Pobierz Aircrafts.json",
     header_overrides_title_file: "Edytor nagłówków",
-    header_overrides_copy_file: "Przeciągnij oczekiwaną etykietę na kolumnę swojego pliku, aby automatycznie zmienić jej nazwę, albo edytuj ją ręcznie. Możesz też dodawać i usuwać nagłówki.",
+    header_overrides_copy_file: "Przypisz oczekiwaną etykietę do kolumny swojego pliku, aby automatycznie zmienić jej nazwę, albo edytuj ją ręcznie. Możesz też dodawać i usuwać nagłówki.",
     header_overrides_placeholder_file: "Wczytaj plik, aby edytować nazwy kolumn.",
     mapping_title: "Mapowanie kolumn",
     mapping_copy: "Kolumny rozpoznane automatycznie we wczytanym CSV.",
@@ -1230,7 +1230,7 @@ const TRANSLATIONS = {
     choose_file: "Dosya seç",
     download_csv_template: "CSV şablonunu indir",
     download_xlsx_template: "XLSX şablonunu indir",
-    hero_how_copy_file: "Dosyanızı yükleyin, beklenen etiketleri doğru sütunlara sürükleyin, turuncu veya kırmızı sinyalleri düzeltin ve ardından üç JSON dosyasını indirin.",
+    hero_how_copy_file: "Dosyanızı yükleyin, beklenen etiketleri doğru sütunlarla eşleştirin, turuncu veya kırmızı sinyalleri düzeltin ve ardından üç JSON dosyasını indirin.",
     output_filenames_html: "Çıktı dosya adları her zaman <code>Flights.json</code>, <code>Pilots.json</code> ve <code>Aircrafts.json</code> olur.",
     template_hint_html: "CSV şablonunda zorunlu başlıklar <code>*</code> ile başlar. XLSX şablonunda zorunlu başlıklar kalın yazılır.",
     default_settings_title: "Varsayılan ayarlar",
@@ -1261,7 +1261,7 @@ const TRANSLATIONS = {
     download_pilots: "Pilots.json indir",
     download_aircrafts: "Aircrafts.json indir",
     header_overrides_title_file: "Başlık düzenleyici",
-    header_overrides_copy_file: "Beklenen bir etiketi dosyanızdaki bir sütunun üzerine sürükleyerek onu otomatik yeniden adlandırın ya da elle düzenleyin. Ayrıca başlık ekleyebilir veya kaldırabilirsiniz.",
+    header_overrides_copy_file: "Beklenen bir etiketi dosyanızdaki bir sütunla eşleştirerek onu otomatik yeniden adlandırın ya da elle düzenleyin. Ayrıca başlık ekleyebilir veya kaldırabilirsiniz.",
     header_overrides_placeholder_file: "Sütun adlarını düzenlemek için bir dosya yükleyin.",
     mapping_title: "Sütun eşleme",
     mapping_copy: "Yüklenen CSV içindeki otomatik tanınan sütunlar.",
@@ -1365,7 +1365,7 @@ const TRANSLATIONS = {
     choose_file: "Выбрать файл",
     download_csv_template: "Скачать шаблон CSV",
     download_xlsx_template: "Скачать шаблон XLSX",
-    hero_how_copy_file: "Загрузите свой файл, перетащите ожидаемые метки на нужные столбцы, исправьте оранжевые или красные сигналы, а затем скачайте три JSON-файла.",
+    hero_how_copy_file: "Загрузите свой файл, назначьте ожидаемые метки нужным столбцам, исправьте оранжевые или красные сигналы, а затем скачайте три JSON-файла.",
     output_filenames_html: "Имена выходных файлов всегда: <code>Flights.json</code>, <code>Pilots.json</code> и <code>Aircrafts.json</code>.",
     template_hint_html: "В шаблоне CSV обязательные заголовки начинаются с <code>*</code>. В шаблоне XLSX обязательные заголовки выделены жирным.",
     default_settings_title: "Значения по умолчанию",
@@ -1396,7 +1396,7 @@ const TRANSLATIONS = {
     download_pilots: "Скачать Pilots.json",
     download_aircrafts: "Скачать Aircrafts.json",
     header_overrides_title_file: "Редактор заголовков",
-    header_overrides_copy_file: "Перетащите ожидаемую метку на столбец вашего файла, чтобы автоматически переименовать его, либо измените название вручную. Вы также можете добавлять или удалять заголовки.",
+    header_overrides_copy_file: "Назначьте ожидаемую метку столбцу вашего файла, чтобы автоматически переименовать его, либо измените название вручную. Вы также можете добавлять или удалять заголовки.",
     header_overrides_placeholder_file: "Загрузите файл, чтобы изменить названия столбцов.",
     mapping_title: "Сопоставление столбцов",
     mapping_copy: "Столбцы, автоматически распознанные во загруженном CSV.",
@@ -1500,7 +1500,7 @@ const TRANSLATIONS = {
     choose_file: "اختر ملفًا",
     download_csv_template: "تنزيل قالب CSV",
     download_xlsx_template: "تنزيل قالب XLSX",
-    hero_how_copy_file: "حمّل ملفك، واسحب التسميات المتوقعة إلى الأعمدة الصحيحة، وصحّح الإشارات البرتقالية أو الحمراء، ثم نزّل ملفات JSON الثلاثة.",
+    hero_how_copy_file: "حمّل ملفك، واربط التسميات المتوقعة بالأعمدة الصحيحة، وصحّح الإشارات البرتقالية أو الحمراء، ثم نزّل ملفات JSON الثلاثة.",
     output_filenames_html: "أسماء ملفات الإخراج تكون دائمًا <code>Flights.json</code> و<code>Pilots.json</code> و<code>Aircrafts.json</code>.",
     template_hint_html: "في قالب CSV، تبدأ العناوين المطلوبة بـ <code>*</code>. وفي قالب XLSX، تكون العناوين المطلوبة بخط عريض.",
     default_settings_title: "الإعدادات الافتراضية",
@@ -1531,7 +1531,7 @@ const TRANSLATIONS = {
     download_pilots: "تنزيل Pilots.json",
     download_aircrafts: "تنزيل Aircrafts.json",
     header_overrides_title_file: "محرر الرؤوس",
-    header_overrides_copy_file: "اسحب تسمية متوقعة إلى عمود في ملفك لإعادة تسميته تلقائيًا، أو عدّله يدويًا. يمكنك أيضًا إضافة الرؤوس أو حذفها.",
+    header_overrides_copy_file: "اربط تسمية متوقعة بعمود في ملفك لإعادة تسميته تلقائيًا، أو عدّله يدويًا. يمكنك أيضًا إضافة الرؤوس أو حذفها.",
     header_overrides_placeholder_file: "حمّل ملفًا لتعديل أسماء الأعمدة.",
     mapping_title: "مطابقة الأعمدة",
     mapping_copy: "الأعمدة التي تم التعرف عليها تلقائيًا في ملف CSV المحمّل.",
@@ -1635,7 +1635,7 @@ const TRANSLATIONS = {
     choose_file: "फ़ाइल चुनें",
     download_csv_template: "CSV टेम्पलेट डाउनलोड करें",
     download_xlsx_template: "XLSX टेम्पलेट डाउनलोड करें",
-    hero_how_copy_file: "अपनी फ़ाइल लोड करें, अपेक्षित लेबल सही कॉलम पर ड्रैग करें, नारंगी या लाल संकेत ठीक करें, फिर तीनों JSON फ़ाइलें डाउनलोड करें।",
+    hero_how_copy_file: "अपनी फ़ाइल लोड करें, अपेक्षित लेबल सही कॉलम से जोड़ें, नारंगी या लाल संकेत ठीक करें, फिर तीनों JSON फ़ाइलें डाउनलोड करें।",
     output_filenames_html: "आउटपुट फ़ाइलों के नाम हमेशा <code>Flights.json</code>, <code>Pilots.json</code> और <code>Aircrafts.json</code> ही रहते हैं।",
     template_hint_html: "CSV टेम्पलेट में आवश्यक हेडर <code>*</code> से शुरू होते हैं। XLSX टेम्पलेट में आवश्यक हेडर बोल्ड होते हैं।",
     default_settings_title: "डिफ़ॉल्ट सेटिंग्स",
@@ -1666,7 +1666,7 @@ const TRANSLATIONS = {
     download_pilots: "Pilots.json डाउनलोड करें",
     download_aircrafts: "Aircrafts.json डाउनलोड करें",
     header_overrides_title_file: "हेडर संपादक",
-    header_overrides_copy_file: "किसी अपेक्षित लेबल को अपनी फ़ाइल के किसी कॉलम पर ड्रैग करके उसका नाम अपने आप बदलें, या उसे मैन्युअली संपादित करें। आप हेडर जोड़ या हटा भी सकते हैं।",
+    header_overrides_copy_file: "किसी अपेक्षित लेबल को अपनी फ़ाइल के किसी कॉलम से जोड़कर उसका नाम अपने आप बदलें, या उसे मैन्युअली संपादित करें। आप हेडर जोड़ या हटा भी सकते हैं।",
     header_overrides_placeholder_file: "कॉलम के नाम संपादित करने के लिए एक फ़ाइल लोड करें।",
     mapping_title: "कॉलम मैपिंग",
     mapping_copy: "लोड की गई CSV में अपने आप पहचाने गए कॉलम।",
@@ -1770,7 +1770,7 @@ const TRANSLATIONS = {
     choose_file: "选择文件",
     download_csv_template: "下载 CSV 模板",
     download_xlsx_template: "下载 XLSX 模板",
-    hero_how_copy_file: "加载你的文件，将预期标签拖到正确的列上，修复橙色或红色提示，然后下载三个 JSON 文件。",
+    hero_how_copy_file: "加载你的文件，将预期标签分配给正确的列，修复橙色或红色提示，然后下载三个 JSON 文件。",
     output_filenames_html: "输出文件名始终为 <code>Flights.json</code>、<code>Pilots.json</code> 和 <code>Aircrafts.json</code>。",
     template_hint_html: "在 CSV 模板中，必填表头以 <code>*</code> 开头。在 XLSX 模板中，必填表头会以粗体显示。",
     default_settings_title: "默认设置",
@@ -1801,7 +1801,7 @@ const TRANSLATIONS = {
     download_pilots: "下载 Pilots.json",
     download_aircrafts: "下载 Aircrafts.json",
     header_overrides_title_file: "表头编辑器",
-    header_overrides_copy_file: "将预期标签拖到文件中的某一列上即可自动重命名，也可以手动修改。你也可以添加或删除表头。",
+    header_overrides_copy_file: "将预期标签分配给文件中的某一列即可自动重命名，也可以手动修改。你也可以添加或删除表头。",
     header_overrides_placeholder_file: "加载文件后即可编辑列名。",
     mapping_title: "列映射",
     mapping_copy: "已加载 CSV 中自动识别出的列。",
@@ -1905,7 +1905,7 @@ const TRANSLATIONS = {
     choose_file: "ファイルを選択",
     download_csv_template: "CSV テンプレートをダウンロード",
     download_xlsx_template: "XLSX テンプレートをダウンロード",
-    hero_how_copy_file: "ファイルを読み込み、想定ラベルを正しい列へドラッグし、オレンジ色や赤色の警告を修正してから、3 つの JSON ファイルをダウンロードします。",
+    hero_how_copy_file: "ファイルを読み込み、想定ラベルを正しい列に割り当て、オレンジ色や赤色の警告を修正してから、3 つの JSON ファイルをダウンロードします。",
     output_filenames_html: "出力ファイル名は常に <code>Flights.json</code>、<code>Pilots.json</code>、<code>Aircrafts.json</code> です。",
     template_hint_html: "CSV テンプレートでは必須ヘッダーは <code>*</code> で始まります。XLSX テンプレートでは必須ヘッダーが太字になります。",
     default_settings_title: "デフォルト設定",
@@ -1936,7 +1936,7 @@ const TRANSLATIONS = {
     download_pilots: "Pilots.json をダウンロード",
     download_aircrafts: "Aircrafts.json をダウンロード",
     header_overrides_title_file: "ヘッダーエディター",
-    header_overrides_copy_file: "想定ラベルをファイルの列へドラッグすると自動で名前を変更できます。手動で編集することもでき、ヘッダーの追加や削除も可能です。",
+    header_overrides_copy_file: "想定ラベルをファイルの列に割り当てると自動で名前を変更できます。手動で編集することもでき、ヘッダーの追加や削除も可能です。",
     header_overrides_placeholder_file: "列名を編集するにはファイルを読み込んでください。",
     mapping_title: "列マッピング",
     mapping_copy: "読み込まれた CSV で自動認識された列です。",
@@ -2040,7 +2040,7 @@ const TRANSLATIONS = {
     choose_file: "파일 선택",
     download_csv_template: "CSV 템플릿 다운로드",
     download_xlsx_template: "XLSX 템플릿 다운로드",
-    hero_how_copy_file: "파일을 불러오고, 예상 라벨을 올바른 열로 드래그한 뒤, 주황색 또는 빨간색 신호를 수정하고, 마지막으로 세 개의 JSON 파일을 다운로드하세요.",
+    hero_how_copy_file: "파일을 불러오고, 예상 라벨을 올바른 열에 할당한 뒤, 주황색 또는 빨간색 신호를 수정하고, 마지막으로 세 개의 JSON 파일을 다운로드하세요.",
     output_filenames_html: "출력 파일 이름은 항상 <code>Flights.json</code>, <code>Pilots.json</code>, <code>Aircrafts.json</code>입니다.",
     template_hint_html: "CSV 템플릿에서는 필수 헤더가 <code>*</code>로 시작합니다. XLSX 템플릿에서는 필수 헤더가 굵게 표시됩니다.",
     default_settings_title: "기본 설정",
@@ -2071,7 +2071,7 @@ const TRANSLATIONS = {
     download_pilots: "Pilots.json 다운로드",
     download_aircrafts: "Aircrafts.json 다운로드",
     header_overrides_title_file: "헤더 편집기",
-    header_overrides_copy_file: "예상 라벨을 파일의 열로 드래그하면 자동으로 이름을 바꿀 수 있고, 직접 수정할 수도 있습니다. 헤더를 추가하거나 삭제할 수도 있습니다.",
+    header_overrides_copy_file: "예상 라벨을 파일의 열에 할당하면 자동으로 이름을 바꿀 수 있고, 직접 수정할 수도 있습니다. 헤더를 추가하거나 삭제할 수도 있습니다.",
     header_overrides_placeholder_file: "열 이름을 편집하려면 파일을 불러오세요.",
     mapping_title: "열 매핑",
     mapping_copy: "불러온 CSV에서 자동으로 인식된 열입니다.",
@@ -3088,6 +3088,7 @@ const appState = {
   expandedProblemLine: null,
   downloads: null,
   lastResult: null,
+  selectedExpectedFieldKey: null,
   language: "en"
 };
 
@@ -3152,11 +3153,13 @@ function initialize() {
   dom.headerOverridesBody?.addEventListener("input", handleHeaderEditorChange);
   dom.headerOverridesBody?.addEventListener("change", handleHeaderEditorChange);
   dom.headerOverridesBody?.addEventListener("click", handleHeaderEditorAction);
+  dom.headerOverridesBody?.addEventListener("click", handleHeaderTapAssignment);
   dom.headerOverridesBody?.addEventListener("dragover", handleHeaderDropTarget);
   dom.headerOverridesBody?.addEventListener("drop", handleHeaderDropTarget);
   dom.headerOverridesBody?.addEventListener("dragleave", handleHeaderDropLeave);
   dom.expectedFieldsPalette?.addEventListener("dragstart", handleExpectedFieldDragStart);
   dom.expectedFieldsPalette?.addEventListener("dragend", clearActiveDropzones);
+  dom.expectedFieldsPalette?.addEventListener("click", handleExpectedFieldSelection);
   dom.errorList?.addEventListener("click", handleBlockingErrorListClick);
   dom.errorList?.addEventListener("keydown", handleBlockingErrorListKeydown);
   dom.problemRowPanel?.addEventListener("click", handleBlockingErrorAction);
@@ -5273,6 +5276,43 @@ function handleExpectedFieldDragStart(event) {
   event.dataTransfer.effectAllowed = "copy";
 }
 
+function handleExpectedFieldSelection(event) {
+  const card = event.target.closest("[data-field-key]");
+  if (!card) {
+    return;
+  }
+
+  const fieldKey = card.dataset.fieldKey;
+  appState.selectedExpectedFieldKey = appState.selectedExpectedFieldKey === fieldKey ? null : fieldKey;
+  updateExpectedFieldSelection();
+}
+
+function updateExpectedFieldSelection() {
+  const selectedFieldKey = appState.selectedExpectedFieldKey;
+  dom.expectedFieldsPalette?.querySelectorAll("[data-field-key]").forEach((card) => {
+    const isSelected = card.dataset.fieldKey === selectedFieldKey;
+    card.classList.toggle("is-selected", isSelected);
+    card.setAttribute("aria-pressed", String(isSelected));
+  });
+  dom.headerOverridesBody?.classList.toggle("field-assignment-active", Boolean(selectedFieldKey));
+}
+
+function handleHeaderTapAssignment(event) {
+  const fieldKey = appState.selectedExpectedFieldKey;
+  if (!fieldKey) {
+    return;
+  }
+
+  const dropzone = event.target.closest("[data-header-dropzone]");
+  if (!dropzone) {
+    return;
+  }
+
+  event.preventDefault();
+  appState.selectedExpectedFieldKey = null;
+  applyExpectedFieldToHeader(dropzone, fieldKey);
+}
+
 function handleHeaderDropTarget(event) {
   const dropzone = event.target.closest("[data-header-dropzone]");
   if (!dropzone) {
@@ -5369,6 +5409,7 @@ function renderExpectedFieldsPalette() {
       class="expected-field-card ${field.required ? "required" : "optional"}"
       type="button"
       draggable="true"
+      aria-pressed="false"
       data-field-key="${escapeHtml(field.key)}"
       title="${escapeHtml(field.aliases[0])}"
     >
@@ -5376,6 +5417,7 @@ function renderExpectedFieldsPalette() {
       <code>${escapeHtml(field.aliases[0])}</code>
     </button>
   `).join("");
+  updateExpectedFieldSelection();
 }
 
 function renderInitialState() {
@@ -5687,7 +5729,7 @@ function renderHeaderEditor(headerDescriptors) {
   renderExpectedFieldsPalette();
 
   if (!headerDescriptors.length) {
-    dom.headerOverridesBody.innerHTML = `<tr><td colspan="4" class="placeholder-cell">${escapeHtml(t("header_overrides_placeholder_file"))}</td></tr>`;
+    dom.headerOverridesBody.innerHTML = `<tr class="header-placeholder-row"><td colspan="4" class="placeholder-cell">${escapeHtml(t("header_overrides_placeholder_file"))}</td></tr>`;
     if (dom.resetHeaderOverrides) {
       dom.resetHeaderOverrides.disabled = true;
     }
@@ -5759,8 +5801,8 @@ function renderHeaderEditor(headerDescriptors) {
 
     return `
       <tr class="${rowClass}">
-        <td>${sourceLabel}</td>
-        <td>
+        <td data-label="${escapeHtml(t("header_original_column"))}">${sourceLabel}</td>
+        <td data-label="${escapeHtml(t("header_rename_to"))}">
           <div
             class="header-dropzone"
             data-header-dropzone="1"
@@ -5785,7 +5827,7 @@ function renderHeaderEditor(headerDescriptors) {
             ${defaultValueMarkup}
           </div>
         </td>
-        <td>
+        <td data-label="${escapeHtml(t("header_editor_action"))}">
           <button
             class="secondary-button table-button"
             type="button"
@@ -5795,7 +5837,7 @@ function renderHeaderEditor(headerDescriptors) {
             ${descriptor.derivedId ? `data-derived-header-id="${escapeHtml(descriptor.derivedId)}"` : ""}
           >${escapeHtml(actionLabel)}</button>
         </td>
-        <td>
+        <td data-label="${escapeHtml(t("header_detected_target"))}">
           <div class="header-detected-cell">
             <span class="status-chip ${statusClass}">${escapeHtml(statusText)}</span>
             <strong class="header-detected-label">${escapeHtml(matchLabel)}</strong>

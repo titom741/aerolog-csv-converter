@@ -45,7 +45,7 @@
   --surface: #2c3056;
   --surface-sunken: #160f28;
   --outline: #42a2ce;
-  --separator: #42a2ce;
+  --separator: rgba(66, 162, 206, 0.28);
   --separator-subtle: #616480;
   --accent: #42a2ce;
   --action-primary: #42a2ce;
@@ -59,6 +59,8 @@
   /* Status colours: semantic, never a product colour, never alone. */
   --success: #4ade80;
   --success-rgb: 74, 222, 128;
+  --caution: #facc15;
+  --caution-rgb: 250, 204, 21;
   --warning: #fb923c;
   --warning-rgb: 251, 146, 60;
   --critical: #f87171;
@@ -75,18 +77,25 @@
   --space-24: 24px;
   --space-32: 32px;
   --space-48: 48px;
+  --space-64: 64px;
+  --page-margin: var(--space-12);
+  --card-padding: var(--space-12);
+  --block-gap: var(--space-12);
   --radius-block: 10px;
-  --radius-field: 3.33px;
+  --radius-field: 7px;
   --radius-pill: 999px;
   --stroke: 1px;
   --outline-width: 1.5px;
   --button-height: 40px;
   --field-height: 40px;
+  --row-min-height: 44px;
 
   /* AnaStates. */
   --disabled-opacity: 0.4;
   --pressed-scale: 0.98;
+  --pressed-veil: 0.1;
   --press-duration: 100ms;
+  --selected-tint: 0.16;
   --selected-bar: 3px;
 
   /* AnaTypography. */
@@ -107,8 +116,8 @@ body {
 
 body {
   font-family: var(--font-ui);
-  font-size: 15px;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.25;
   color: var(--text-primary);
   /* Brand-chart gradient behind the header and hero, then the flat background. */
   background:
@@ -134,6 +143,11 @@ strong {
   font-weight: 600;
 }
 
+::selection {
+  background: rgba(var(--accent-rgb), 0.35);
+  color: var(--text-primary);
+}
+
 h1,
 h2,
 h3 {
@@ -149,7 +163,7 @@ h3 {
 
 .app-bar-inner,
 .page-shell {
-  width: min(1240px, calc(100% - 2 * var(--space-24)));
+  width: min(1240px, calc(100% - 2 * var(--page-margin)));
   margin-inline: auto;
 }
 
@@ -165,7 +179,7 @@ h3 {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-8);
+  gap: 10px;
 }
 
 /* "ΛNΛ | LOG": Syncopate with the crossbar-less A drawn from the font's own
@@ -176,7 +190,7 @@ h3 {
   align-items: baseline;
   direction: ltr;
   font-family: var(--font-brand);
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 400;
   line-height: 1;
   color: var(--text-primary);
@@ -214,12 +228,12 @@ h3 {
 }
 
 .brand-baseline {
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 500;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.336em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-right: -0.3em;
+  margin-right: -0.336em;
 }
 
 .app-bar-actions {
@@ -234,7 +248,7 @@ h3 {
   margin: 0;
   padding: var(--space-4) var(--space-12);
   border-radius: var(--radius-pill);
-  background: rgba(22, 15, 40, 0.6);
+  background: color-mix(in srgb, var(--background) 60%, transparent);
   color: var(--text-secondary);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
@@ -251,7 +265,7 @@ h3 {
 .language-control select {
   width: auto;
   min-width: 150px;
-  background-color: rgba(22, 15, 40, 0.6);
+  background-color: var(--surface-sunken);
 }
 
 /* ---------- Layout ---------- */
@@ -265,7 +279,7 @@ h3 {
 }
 
 .section {
-  margin-top: var(--space-32);
+  margin-top: var(--space-16);
 }
 
 /* AnaSection: accent block title above its card. */
@@ -274,11 +288,11 @@ h3 {
   flex-direction: column;
   gap: var(--space-4);
   padding-inline: var(--space-4);
-  margin-bottom: var(--space-12);
+  margin-bottom: var(--space-8);
 }
 
 .section-heading h2 {
-  font-size: 20px;
+  font-size: 15px;
   font-weight: 600;
   line-height: 1.25;
   color: var(--accent);
@@ -287,7 +301,7 @@ h3 {
 .section-heading p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 12px;
 }
 
 /* AnaCard: surface, thin accent outline, 10 px radius. */
@@ -295,7 +309,7 @@ h3 {
   background: var(--surface);
   border: var(--stroke) solid var(--outline);
   border-radius: var(--radius-block);
-  padding: var(--space-24);
+  padding: var(--card-padding);
 }
 
 .card h3 {
@@ -318,14 +332,14 @@ h3 {
 
 h1 {
   max-width: 900px;
-  font-size: clamp(24px, 2.4vw, 32px);
+  font-size: clamp(24px, 2.4vw, 28px);
   font-weight: 500;
   line-height: 1.2;
 }
 
 h1 code {
   font-size: 0.8em;
-  background: rgba(22, 15, 40, 0.6);
+  background: color-mix(in srgb, var(--background) 60%, transparent);
 }
 
 .hero-copy {
@@ -340,11 +354,11 @@ h1 code {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-12);
-  margin-top: var(--space-24);
+  margin-top: var(--space-16);
 }
 
 .card.hero-brief-card {
-  padding: var(--space-16);
+  padding: var(--card-padding);
 }
 
 .hero-brief-card h2 {
@@ -375,8 +389,8 @@ h1 code {
 
 .helper-text {
   margin: var(--space-12) 0 0;
-  font-size: 13px;
-  line-height: 1.55;
+  font-size: 12px;
+  line-height: 1.25;
   color: var(--text-secondary);
 }
 
@@ -459,7 +473,7 @@ h1 code {
 }
 
 .file-button:focus-within {
-  outline: var(--outline-width) solid var(--text-primary);
+  outline: var(--outline-width) solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -476,6 +490,7 @@ label {
   flex-direction: column;
   gap: var(--space-4);
   font-size: 14px;
+  line-height: 1.25;
   color: var(--text-primary);
 }
 
@@ -545,7 +560,7 @@ input[type="text"]:disabled {
 .summary-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  row-gap: var(--space-16);
+  row-gap: var(--space-12);
 }
 
 .summary-card {
@@ -775,6 +790,7 @@ input[type="text"]:disabled {
   gap: 2px;
   align-items: flex-start;
   width: 100%;
+  min-height: var(--row-min-height);
   padding: var(--space-8) var(--space-12);
   border: var(--stroke) solid var(--separator-subtle);
   border-inline-start: var(--selected-bar) solid var(--separator-subtle);
@@ -790,6 +806,18 @@ input[type="text"]:disabled {
 
 .expected-field-card.required {
   border-inline-start-color: var(--success);
+}
+
+.expected-field-card.is-selected {
+  border-color: var(--accent);
+  border-inline-start-color: var(--accent);
+  background: rgba(var(--accent-rgb), var(--selected-tint));
+  cursor: pointer;
+}
+
+.field-assignment-active .header-dropzone {
+  outline: var(--outline-width) dashed var(--accent);
+  outline-offset: 3px;
 }
 
 .expected-field-card:hover {
@@ -827,6 +855,7 @@ table {
 
 th,
 td {
+  height: var(--row-min-height);
   padding: var(--space-12);
   text-align: start;
   vertical-align: top;
@@ -911,7 +940,7 @@ td:first-child {
 }
 
 .header-dropzone.dropzone-active {
-  background: rgba(var(--accent-rgb), 0.16);
+  background: rgba(var(--accent-rgb), var(--selected-tint));
   outline: var(--outline-width) dashed var(--accent);
   outline-offset: 3px;
 }
@@ -1061,7 +1090,7 @@ td:first-child {
   position: fixed;
   inset: 0;
   z-index: 30;
-  background: rgba(22, 15, 40, 0.72);
+  background: color-mix(in srgb, var(--background) 72%, transparent);
   backdrop-filter: blur(4px);
 }
 
@@ -1091,7 +1120,7 @@ td:first-child {
   border-radius: var(--radius-block);
   border: var(--stroke) solid var(--outline);
   background: var(--surface);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+  box-shadow: none;
   overflow: hidden;
 }
 
@@ -1301,7 +1330,7 @@ pre {
 @media (max-width: 720px) {
   .app-bar-inner,
   .page-shell {
-    width: calc(100% - 2 * var(--space-16));
+    width: calc(100% - 2 * var(--page-margin));
   }
 
   .app-bar-inner {
@@ -1438,5 +1467,152 @@ pre {
 
   .expected-field-card strong {
     font-size: 12px;
+  }
+}
+
+/* Smartphone portrait: labels become a two-row horizontal palette and the
+   source columns become full-width cards. Desktop, tablet and landscape keep
+   the denser table layout. */
+@media (max-width: 720px) and (orientation: portrait) {
+  .editor-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-12);
+  }
+
+  .editor-sidebar {
+    position: static;
+    top: auto;
+    min-width: 0;
+    padding: var(--space-12);
+    overflow: hidden;
+  }
+
+  .card .editor-sidebar-title {
+    margin-bottom: var(--space-8);
+  }
+
+  .expected-fields-palette {
+    display: grid;
+    grid-template-rows: repeat(2, minmax(var(--row-min-height), auto));
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(152px, 44vw);
+    gap: var(--space-8);
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-inline: contain;
+    padding: 2px 2px var(--space-8);
+    scroll-padding-inline: 2px;
+    scroll-snap-type: inline proximity;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .expected-field-card {
+    height: 100%;
+    scroll-snap-align: start;
+  }
+
+  .table-shell {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+  }
+
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  table {
+    min-width: 0;
+  }
+
+  thead {
+    display: none;
+  }
+
+  tbody {
+    display: grid;
+    gap: var(--space-12);
+  }
+
+  tbody tr {
+    padding: var(--space-12);
+    border: var(--stroke) solid var(--outline);
+    border-inline-start: var(--selected-bar) solid var(--separator-subtle);
+    border-radius: var(--radius-block);
+    background: var(--surface-sunken);
+    overflow: hidden;
+  }
+
+  tbody tr.header-row-matched-required {
+    border-inline-start-color: var(--success);
+    background: rgba(var(--success-rgb), 0.05);
+  }
+
+  tbody tr.header-row-matched-optional {
+    border-inline-start-color: var(--info);
+    background: rgba(var(--info-rgb), 0.05);
+  }
+
+  tbody tr.header-row-unmatched {
+    border-inline-start-color: var(--warning);
+    background: rgba(var(--warning-rgb), 0.07);
+  }
+
+  tbody tr.header-row-removed {
+    opacity: 0.55;
+  }
+
+  tbody td,
+  .header-row-matched-required td,
+  .header-row-matched-optional td,
+  .header-row-unmatched td {
+    height: auto;
+    min-height: 0;
+    padding: var(--space-8) 0;
+    border: 0;
+    background: transparent;
+  }
+
+  tbody td:first-child {
+    padding-top: 0;
+    border-inline-start: 0;
+  }
+
+  tbody td:last-child {
+    padding-bottom: 0;
+  }
+
+  tbody td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: var(--space-4);
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 400;
+  }
+
+  .header-placeholder-row td {
+    padding: 0;
+  }
+
+  .override-input,
+  .default-value-input {
+    min-width: 0;
+  }
+
+  .header-detected-cell,
+  .header-source-stack {
+    width: 100%;
+  }
+
+  .table-button {
+    width: 100%;
+    min-height: var(--button-height);
   }
 }
